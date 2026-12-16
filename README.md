@@ -76,3 +76,7 @@ Veriler Dünya Bankası'nın açık veri koşullarına tabidir. Her gösterge i�
 
 Bu pakette bazı dosyalar "ara sürüm" olarak işaretlidir. Nihai sonuçlar için "Sohbet çıktısı" ve "Dosya" olarak işaretlenmiş dosyalar kullanılmalıdır. Ayrıntı için `00\_MANIFEST.md` dosyasına bakın.
 
+
+## Tam rapor
+
+Rapor: [rapor/RAPOR_TAM.md](rapor/RAPOR_TAM.md)
