@@ -70,7 +70,7 @@ Veriler Dünya Bankası'nın açık veri koşullarına tabidir. Her gösterge i�
 
 ## Sürüm notu
 
-**Regresyon sonuçları 5 katlı hızlı modda (FAST\_MODE = True) üretildi.** Sınıflandırma sonuçları 10 katlı nihai modda. Regresyonun son raporda kullanılacak sayıları için `regresyon.ipynb` `FAST\_MODE = False` ile yeniden çalıştırılmalı.
+Sınıflandırma ve regresyon sonuçları 10 katlı nihai modda (FAST_MODE = False) üretildi.
 
 
 
