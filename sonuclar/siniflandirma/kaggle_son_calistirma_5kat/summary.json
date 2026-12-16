@@ -1,0 +1,12 @@
+{
+  "en_iyi_model": "CatBoost",
+  "cv_dengeli_dogruluk": 0.703,
+  "test_metrikleri": {
+    "dengeli_dogruluk": 0.632,
+    "f1_makro": 0.657,
+    "mcc": 0.566,
+    "kappa": 0.554
+  },
+  "friedman_p": 0.0,
+  "fast_mode": true
+}

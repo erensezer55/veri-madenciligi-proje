@@ -1,0 +1,8 @@
+model,r2_ortalama,r2_ss,mae_ortalama
+Extra Trees,0.865,0.048,2.071
+Random Forest,0.851,0.041,2.137
+CatBoost,0.85,0.036,2.358
+HistGradientBoosting,0.848,0.038,2.29
+XGBoost,0.839,0.034,2.426
+Ridge,0.687,0.091,3.466
+Dummy (ortalama),-0.08,0.02,7.126

@@ -1,0 +1,1 @@
+{"model": "Extra Trees", "egitim_dengeli_dogruluk": 0.967, "test_dengeli_dogruluk": 0.653, "test_f1_makro": 0.676, "test_mcc": 0.582, "test_kappa": 0.569}

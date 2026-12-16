@@ -1,0 +1,4 @@
+model,varsayilan_cv_r2,ayarli_cv_r2,varsayilan_test_r2,ayarli_test_r2,en_iyi_parametre
+Random Forest,0.696,0.737,0.747,0.734,"{'n_estimators': 400, 'min_samples_leaf': 5, 'max_features': 0.5, 'max_depth': None}"
+Extra Trees,0.705,0.733,0.75,0.7,"{'n_estimators': 200, 'min_samples_leaf': 5, 'max_features': 0.5, 'max_depth': None}"
+HistGradientBoosting,0.704,0.724,0.748,0.715,"{'max_leaf_nodes': 15, 'max_depth': 4, 'learning_rate': 0.03, 'l2_regularization': 1.0}"

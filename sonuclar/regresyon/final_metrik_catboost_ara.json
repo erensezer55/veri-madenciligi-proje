@@ -1,0 +1,9 @@
+{
+  "model": "CatBoost",
+  "egitim_r2": 0.879,
+  "test_r2": 0.763,
+  "test_r2_duzeltilmis": 0.762,
+  "test_mae": 2.735,
+  "test_rmse": 3.724,
+  "test_mape": 0.0406
+}

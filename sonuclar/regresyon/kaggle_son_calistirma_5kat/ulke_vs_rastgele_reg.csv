@@ -1,0 +1,18 @@
+model,ulke_bazli_r2,rastgele_r2,fark
+Extra Trees,0.705,0.899,0.194
+Random Forest,0.696,0.889,0.193
+LightGBM,0.708,0.88,0.172
+HistGradientBoosting,0.704,0.875,0.17
+CatBoost,0.721,0.858,0.137
+XGBoost,0.702,0.855,0.153
+Gradient Boosting,0.7,0.819,0.119
+KNN,0.664,0.812,0.149
+Karar ağacı,0.602,0.779,0.177
+MLP,0.691,0.767,0.075
+SVR,0.693,0.744,0.052
+AdaBoost,0.683,0.695,0.013
+Doğrusal regresyon,0.688,0.694,0.006
+Lasso,0.688,0.694,0.006
+Ridge,0.688,0.694,0.006
+ElasticNet,0.688,0.694,0.006
+Dummy (ortalama),-0.005,-0.005,-0.001

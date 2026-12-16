@@ -1,0 +1,57 @@
+{
+  "gostergeler": [
+    {
+      "kod": "SP.DYN.LE00.IN",
+      "kaynak": "WB API",
+      "ad": "Life expectancy at birth, total (years)",
+      "erisim_tarihi": "2026-11-30"
+    },
+    {
+      "kod": "NY.GNP.PCAP.CD",
+      "kaynak": "WB API",
+      "ad": "GNI per capita, Atlas method (current US$)",
+      "erisim_tarihi": "2026-11-30"
+    },
+    {
+      "kod": "SH.XPD.CHEX.GD.ZS",
+      "kaynak": "WB API",
+      "ad": "Current health expenditure (% of GDP)",
+      "erisim_tarihi": "2026-11-30"
+    },
+    {
+      "kod": "SE.ADT.LITR.ZS",
+      "kaynak": "WB API",
+      "ad": "Literacy rate, adult total (% of people ages 15 and above)",
+      "erisim_tarihi": "2026-11-30"
+    },
+    {
+      "kod": "IT.NET.USER.ZS",
+      "kaynak": "WB API",
+      "ad": "Individuals using the Internet (% of population)",
+      "erisim_tarihi": "2026-11-30"
+    },
+    {
+      "kod": "SP.URB.TOTL.IN.ZS",
+      "kaynak": "WB API",
+      "ad": "Urban population (% of total population)",
+      "erisim_tarihi": "2026-11-30"
+    },
+    {
+      "kod": "EG.ELC.ACCS.ZS",
+      "kaynak": "WB API",
+      "ad": "Access to electricity (% of population)",
+      "erisim_tarihi": "2026-11-30"
+    },
+    {
+      "kod": "SL.UEM.TOTL.ZS",
+      "kaynak": "WB API",
+      "ad": "Unemployment, total (% of total labor force) (modeled ILO estimate)",
+      "erisim_tarihi": "2026-11-30"
+    }
+  ],
+  "etiket_kaynagi": "NY.GNP.PCAP.CD",
+  "dislananlar": [
+    "NY.GDP.PCAP.CD",
+    "SP.DYN.IMRT.IN"
+  ]
+}

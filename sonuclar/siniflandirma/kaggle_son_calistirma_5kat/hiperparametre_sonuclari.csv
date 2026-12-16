@@ -1,0 +1,4 @@
+model,varsayilan_cv,ayarli_cv,varsayilan_test,ayarli_test,sure_sn,en_iyi_parametre
+Extra Trees,0.695,0.703,0.653,0.569,22.1,"{'n_estimators': 200, 'min_samples_leaf': 10, 'max_features': 'sqrt', 'max_depth': 16}"
+Random Forest,0.702,0.711,0.66,0.62,65.8,"{'n_estimators': 600, 'min_samples_leaf': 5, 'max_features': 0.5, 'max_depth': 8}"
+CatBoost,0.703,0.702,0.632,0.593,112.8,"{'learning_rate': 0.03, 'l2_leaf_reg': 5, 'iterations': 300, 'depth': 4}"

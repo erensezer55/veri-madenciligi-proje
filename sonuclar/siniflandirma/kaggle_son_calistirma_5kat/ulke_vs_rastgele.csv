@@ -1,0 +1,16 @@
+model,ulke_bazli,rastgele,fark
+Extra Trees,0.695,0.888,0.193
+LightGBM,0.676,0.878,0.203
+HistGradientBoosting,0.673,0.877,0.204
+Random Forest,0.702,0.863,0.161
+XGBoost,0.686,0.825,0.139
+CatBoost,0.703,0.824,0.121
+Gradient Boosting,0.688,0.803,0.116
+KNN,0.618,0.746,0.128
+Karar ağacı,0.64,0.738,0.099
+SVM,0.632,0.719,0.087
+AdaBoost,0.673,0.676,0.004
+MLP,0.615,0.663,0.048
+Lojistik regresyon,0.631,0.651,0.02
+Naive Bayes,0.604,0.615,0.011
+Dummy (en sık sınıf),0.25,0.25,0.0
