@@ -1,0 +1,73 @@
+id,title,etiket,insan_etiket,model_etiket
+2004.00653,A Linear-Quadratic Stackelberg Differential Game with Mixed Deterministic and Stochastic Controls,CIKAR,CIKAR,RISK
+1902.06792,"Short and Long-term Pattern Discovery Over Large-Scale
+  Geo-Spatiotemporal Data",CIKAR,DIGER,CIKAR
+1712.07924,"Matching Code and Law: Achieving Algorithmic Fairness with Optimal
+  Transport",CIKAR,CIKAR,PRIM
+2003.03466,Deep learning for prediction of population health costs,HASAR,MORTALITE;HASAR,CIKAR
+1203.3031,"Using Decision Tree Learner to Classify Solvency Position for Thai
+  Non-life Insurance Companies",RISK,MORTALITE;PRIM,CIKAR
+2604.24546,Comonotonic improvement under feasibility constraints,RISK,RISK;HASAR,RISK
+1811.08706,A sparse grid approach to balance sheet risk measurement,RISK,RISK,RISK
+1207.6539,"Some Properties of the Generalized Stuttering Poisson Distribution and
+  its Applications",HASAR,HASAR,HASAR
+2411.16902,Bounding causal effects with an unknown mixture of informative and non-informative missingness,CIKAR,RISK;MORTALITE,CIKAR
+1905.12852,A New Mixed Generalized Negative Binomial Distribution,CIKAR,HASAR;PRIM,CIKAR
+1404.0879,"Utility indifference pricing of derivatives written on industrial loss
+  indexes",PRIM,HASAR;PRIM,PRIM
+1608.04683,A Penny Saved is a Penny Earned: Less Expensive Zero Coupon Bonds,CIKAR,CIKAR,RISK
+2611.21403,Portrait Fitness as a Pretext: Probing Implicit Demographic Bias in VLMs,CIKAR,,CIKAR
+1404.5771,"Asymptotics for a discrete-time risk model with the emphasis on
+  financial risk",RISK,RISK,RISK
+2311.08431,"Assuring the emotional and cultural intelligence of intelligent software
+  systems",CIKAR,CIKAR,CIKAR
+2512.06648,Financial Fraud Identification and Interpretability Study for Listed Companies Based on Convolutional Neural Network,CIKAR,CIKAR,CIKAR
+2102.02142,"The Great Equalizer: Medicare and the Geography of Consumer Financial
+  Strain",DIGER,RISK,CIKAR
+1510.00179,Modeling extreme values by the residual coefficient of variation,CIKAR,HASAR,CIKAR
+2004.02296,"Effects of the Affordable Care Act Dependent Coverage Mandate on Health
+  Insurance Coverage for Individuals in Same-Sex Couples",DIGER,MORTALITE;PRIM,CIKAR
+2004.05471,Farmland Parcel Delineation Using Spatio-temporal Convolutional Networks,CIKAR,CIKAR,DIGER
+1108.4393,Pricing Variable Annuity Contracts with High-Water Mark Feature,PRIM,PRIM,PRIM
+2203.05139,"On the surplus management of funds with assets and liabilities in
+  presence of solvency requirements",RISK,RISK,RISK
+2111.15618,"Analise Demografica e Socioeconomica do Uso e do Acesso a Medicamentos
+  Antidepressivos no Brasil",CIKAR,MORTALITE;PRIM,CIKAR
+2508.15355,Time-consistent catastrophe risk management under the path-dependent effects,DIGER,PRIM;RISK,RISK
+2409.16127,"Navigating Uncertainty: Risk-Averse vs. Risk-Prone Strategies in
+  Populations Facing Demographic and Environmental Stochasticity",CIKAR,RISK,CIKAR
+1802.09630,"Searching for, and quantifying, non-convexity of functions",CIKAR,PRIM;RISK,CIKAR
+1705.09405,Approximation of Ruin Probabilities via Erlangized Scale Mixtures,RISK,HASAR,RISK
+2603.00851,Robust Optimal Portfolio in a Mixture Setting with Partial Ambiguity,RISK,DIGER,RISK
+0911.3270,Nonparametric Bayesian Inference on Bivariate Extremes,CIKAR,PRIM,REZERV
+quant-ph/0407007,"Teleportation with insurance of an entangled atomic state via cavity
+  decay",CIKAR,CIKAR,CIKAR
+1510.03928,"Weakly chained matrices, policy iteration, and impulse control",CIKAR,CIKAR,RISK
+1810.01195,"High-dimensional functional time series forecasting: An application to
+  age-specific mortality rates",MORTALITE,MORTALITE,CIKAR
+1701.07218,"Premium valuation for a multiple state model containing manifold
+  premium-paid states",PRIM,PRIM;MORTALITE,RISK
+2010.05311,Interpretable Neural Networks for Panel Data Analysis in Economics,CIKAR,,CIKAR
+1811.11326,"Swimming with Wealthy Sharks: Longevity, Volatility and the Value of
+  Risk Pooling",DIGER,MORTALITE;PRIM,PRIM
+2408.12933,When is truncated stop loss optimal?,RISK,RISK,RISK
+2305.02818,"Estimating Racial and Ethnic Healthcare Quality Disparities Using
+  Exploratory Item Response Theory and Latent Class Item Response Theory Models",CIKAR,CIKAR,CIKAR
+2611.18802,Actuarial-Informed Neural Networks: Constrained Deep Learning for Sex-Specific Multi-Population Longevity Forecasting,MORTALITE;RISK,MORTALITE,CIKAR
+1010.5605,"Revisiting Gruss's inequality: covariance bounds,QDE but not QD copulas,
+  and central moments",CIKAR,CIKAR,CIKAR
+2111.10164,"Assessing the impact of the COVID-19 shock on a stochastic
+  multi-population mortality model",MORTALITE,MORTALITE,MORTALITE
+2606.14830,Pricing Excess-of-Loss Reinsurance and CAT Bonds under Climate Uncertainty: A Cox Process Framework with Temperature-Dependent Stochastic Intensity,PRIM;RISK,HASAR,PRIM;RISK
+2208.11047,"Regression discontinuity design in perinatal epidemiology and birth
+  cohort research",CIKAR,CIKAR,CIKAR
+2006.00447,Cox Point Process Regression,CIKAR,HASAR;RISK,CIKAR
+2101.01254,"Partial Identification in Nonseparable Binary Response Models with
+  Endogenous Regressors",CIKAR,CIKAR,CIKAR
+2212.10320,"Construction of extra-large scale screening tools for risks of severe
+  mental illnesses using real world healthcare data",CIKAR,DIGER,CIKAR
+2208.04688,Connected Vehicle Platforms for Dynamic Insurance,DIGER,PRIM,CIKAR
+2107.03883,Moment-based density and risk estimation from grouped summary statistics,HASAR,PRIM;RISK,CIKAR
+2601.03451,Microeconomic Foundations of Multi-Agent Learning,CIKAR,CIKAR,CIKAR
+2507.08193,Entity-Specific Cyber Risk Assessment using InsurTech Empowered Risk Factors,HASAR,DIGER,CIKAR
+2610.09671,InsClaimBench: Benchmarking Insurance Claim Adjudication Across the Decision Chain,DIGER,MORTALITE,DIGER

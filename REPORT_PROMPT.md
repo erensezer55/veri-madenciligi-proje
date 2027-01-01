@@ -1,5 +1,7 @@
 # Rapor yazım yönergesi
 
+> Aşağıdaki regresyon sayıları eski 5 katlı çalıştırmaya aittir. Güncel değerler `sonuclar/regresyon/regresyon_ciktisi.txt` dosyasındadır.
+
 Bu dosya, proje raporunu yazmak için kullanılacak yönergedir. Raporu bir yazar (sen ya da bir dil modeli) bu yönergeye göre yazar. Tüm sayılar bu paketteki `sonuclar/` klasöründeki dosyalardan alınmalıdır.
 
 ## Kurallar

@@ -68,7 +68,7 @@ Bu dosya paketteki her dosyanın kaynağını ve durumunu listeler.
 
 **Kaggle'dan eklendi:** `eda.png`, `artik_analizi.png`, `ogrenme_egrisi.png`, `summary.json`, `hata_yil.csv`.
 
-**Önemli: Regresyon sonuçları FAST_MODE = True (5 kat CV) ile üretildi.** `summary.json` içindeki `fast_mode: true` bunu gösteriyor. Sınıflandırmada 10 katlı nihai sonuçlar var, regresyonda yok. Rapor için regresyon notebook'u `FAST_MODE = False` ile tekrar çalıştırılmalı. Mevcut regresyon sayıları (R² 0.705, test R² 0.750) 5 katlı tahminlerdir ve nihai rakam olarak kullanılmadan önce yenilenmeli. Kaggle'daki son çalıştırma tam olarak `kaggle_son_calistirma_5kat/` klasöründe saklanıyor.
+**Güncelleme:** Regresyon notebook'u `FAST_MODE = False` (10 kat) ile yeniden çalıştırıldı. Geçerli sonuçlar `regresyon_ciktisi.txt`, `summary.json`, `final_metrik.json` ve PNG dosyalarıdır. Yukarıdaki tablodaki diğer regresyon CSV dosyaları 5 katlı ara sürümdür ve `eski_5kat/` klasörüne taşınmıştır.
 
 ## Kaydedilmeyen
 

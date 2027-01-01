@@ -1,0 +1,5 @@
+karsilastirma,n,birebir,birebir_oran,kappa,en_az_bir_ortak
+model - Claude (50),50,32,0.64,0.462,32
+model - Claude (48),48,30,0.625,0.453,30
+model - insan (48),48,15,0.312,0.15,19
+Claude - insan (48),48,21,0.438,0.316,26

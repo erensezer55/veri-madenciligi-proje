@@ -15,7 +15,7 @@ Girdiler bir yıl önceki (t-1) değerlerden oluşmaktadır: sağlık harcaması
 
 Modellerin değerlendirmesinde rastgele bölme yerine iki ayrı doğrulama kullanılmıştır: ülke bazlı çapraz doğrulama (eğitimde görülmemiş ülkeler) ve zaman bazlı test (2019–2023). Bu ayrım önemlidir, çünkü rastgele bölmede sınıflandırma dengeli doğruluğu 0,893 çıkmakta, zamana göre test edildiğinde 0,653'e düşmektedir.
 
-Sınıflandırmada ve regresyonda en iyi performansı Extra Trees göstermiştir. Sınıflandırmada zaman bazlı test dengeli doğruluğu 0,653, makro F1 0,676, MCC 0,582; regresyonda test R² 0,750, MAE 2,66 yıl, MAPE %4,0 olmuştur. Yıllık yeniden eğitim, modeli sabit tutmaya göre her iki görevde de belirgin biçimde daha iyi sonuç vermiştir.
+Sınıflandırmada nihai model Extra Trees'tir: zaman bazlı test dengeli doğruluğu 0,653, makro F1 0,676, MCC 0,582. Regresyonda nihai model CatBoost'tur: test R² 0,763, MAE 2,74 yıl, MAPE %4,1. Yıllık yeniden eğitim, incelenen yılların çoğunda sabit bir modelden daha iyi sonuç vermiştir.
 
 ---
 
@@ -79,7 +79,7 @@ Rastgele bölme, zamansal bağımlılığı ve ülke etkisini gözden kaçırdı
 
 ### 3.3 Modeller ve ayarlama
 
-Dört ağaç tabanlı yöntem karşılaştırılmıştır: Extra Trees, CatBoost ve Random Forest. Ayrıca hiperparametre ayarlaması denenmiştir. Ayarlama kararı, performansı yalnızca doğrulama aşamasında değil test aşamasında da izleyerek verilmiştir. Sonuçta varsayılan parametreler tutulmuştur, çünkü ayarlamanın test performansını düşürdüğü gözlemlenmiştir.
+Sınıflandırmada 15, regresyonda 17 model (basit referans dâhil) ülke bazlı 10 katlı çapraz doğrulamayla karşılaştırılmıştır. Regresyonda ilk üç model Holm düzeltmeli ikili testlerle karşılaştırılmıştır. Hiperparametre ayarı ayrıca denenmiş; çapraz doğrulamada iyileşme sağlasa da test sonucunu düşürdüğü için varsayılan parametreler tutulmuştur.
 
 ### 3.4 Değerlendirme ölçütleri
 
@@ -106,11 +106,17 @@ En iyi üç model (Extra Trees, CatBoost, Random Forest) ülke bazlı çapraz do
 | Zaman bazlı test (2019–2023) | 0,653 | 0,676 | 0,582 |
 | Rastgele bölme (karşılaştırma) | 0,893 | — | — |
 
-Rastgele bölmedeki 0,893 değeri, zamansal sızıntı ve ülke tekrarından kaynaklanan şişirilmiş bir sonuçtur. Gerçek performansı zaman bazlı test verir. Referans olarak, rastgele tahmin dengeli doğrulukta 0,25 verir (dört sınıf). Model bu referansın belirgin üzerindedir.
+Rastgele bölmedeki 0,893 değeri, aynı ülkenin farklı yıllarının hem eğitimde hem testte bulunmasından kaynaklanan şişirilmiş bir sonuçtur; ülke bazlı CV'deki karşılığı 0,704'tür. Referans olarak, en sık sınıfı tahmin eden model dengeli doğrulukta 0,25 verir.
 
 ### 4.3 Yıllık yeniden eğitim
 
-Modelin her yıl yeniden eğitilmesi, sabit modelden daha iyi sonuç vermiştir. 2019–2023 ortalama dengeli doğruluğu yeniden eğitimde 0,813, sabit modelde 0,651'dir. Bu fark, ekonomik koşullardaki değişimin model güncellemesiyle yakalanabildiğini gösterir.
+Her yıl yalnızca önceki yıllarla yeniden eğitilen modelin 2019–2023 ortalama dengeli doğruluğu 0,814'tür. Doğruluk oranı üzerinden, 2019–2021 penceresi için bir kez eğitilen modelle karşılaştırma şöyledir:
+
+| Yıl | Yıllık yeniden eğitim | Pencere modeli |
+|---|---|---|
+| 2019 | 0,842 | 0,842 |
+| 2020 | 0,851 | 0,736 |
+| 2021 | 0,801 | 0,657 |
 
 ### 4.4 Yorum
 
@@ -122,27 +128,25 @@ Model, gelir grubunu makul ölçüde tahmin edebilmektedir. Hata genellikle kom�
 
 ### 5.1 Model karşılaştırması
 
-Regresyonda da Extra Trees en iyi performansı göstermiştir. Ülke bazlı çapraz doğrulama R² değeri 0,719'dur.
+Ülke bazlı 10 katlı çapraz doğrulamada en yüksek R² CatBoost'ta (0,722), ardından Extra Trees (0,719) ve Gradient Boosting'dedir (0,707). Bu üç model arasındaki farklar anlamlı değildir (Holm düzeltmeli p ≥ 0,49). Nihai model, önceden belirlenen kurala göre en yüksek CV sonucunu veren CatBoost'tur.
 
 ### 5.2 Sonuçlar
 
 | Değerlendirme | R² | MAE (yıl) | MAPE |
 |---|---|---|---|
-| Ülke bazlı CV | 0,719 | — | — |
-| Zaman bazlı test (2019–2023) | 0,750 | 2,66 | %4,0 |
-| Rastgele bölme (karşılaştırma) | 0,901 | — | — |
+| Ülke bazlı CV (CatBoost) | 0,722 | 3,34 | %5,2 |
+| Zaman bazlı test (2019–2023) | 0,763 | 2,74 | %4,1 |
+| Rastgele bölme (karşılaştırma) | 0,859 | — | — |
+
+Eğitim R² değeri 0,879'dur. Extra Trees aynı testte R² 0,750 ve MAE 2,66 yıl vermiştir.
 
 ### 5.3 Yıllık yeniden eğitim
 
-Yeniden eğitimde ortalama R² 0,848 ve MAE 2,0 yıldır. Sabit modelde ortalama R² 0,747'dir. Yıllık güncellemenin etkisi regresyonda da belirgindir.
+2019–2023 ortalamasında yıllık yeniden eğitilen modelde R² 0,80 ve MAE 2,5 yıl; sabit modelde R² 0,76 ve MAE 2,7 yıldır. Fark 2019'da yoktur, sonraki yıllarda ortaya çıkar.
 
 ### 5.4 Hata analizi
 
-En büyük hata Central African Republic'te görülmüştür (yaklaşık 17 yıl). Bu ülkenin kaynak verisinde şüpheli tek yıllık düşüşler bulunmaktadır. Bu düşüşler gerçek bir sağlık krizini mi yansıtıyor yoksa kaynak veya birleştirme hatası mı, kesin olarak belirlenememiştir. Bu nedenle bulgu, veri kalitesi uyarısı olarak raporlanmıştır.
-
-### 5.5 Duyarlılık analizi
-
-Kırılgan olduğu belirlenen altı ülke çıkarıldığında test R² 0,750'den 0,768'e yükselmektedir. Ancak bu ülkelerin seçimi sonuçlara bakılarak yapılmıştır. Dolayısıyla bu bir seçim yanlılığı riskidir ve sonuç ihtiyatla yorumlanmalıdır.
+En büyük ortalama hata Central African Republic'tedir (17,5 yıl); ardından Nauru (10,1) ve Bolivia (9,7) gelir. Central African Republic'in verisindeki ani düşüşlerin gerçek bir krizi mi yoksa kaynak hatasını mı yansıttığı belirlenememiştir.
 
 ---
 
@@ -152,9 +156,9 @@ Bu bölüm çalışmanın zayıf noktalarını açıkça belirtir.
 
 1. **Test dönemi iki kez kullanılmıştır.** 2019–2023 dönemi hem hiperparametre ayarlamasında hem model seçiminde kullanılmıştır. Bu, test performansını hafifçe iyimser gösterebilir. Bağımsız bir son test dönemi ayrılmamıştır.
 
-2. **Regresyonda log dönüşümü denenmemiştir.** Hedef değişkenin dağılımına bağlı olarak dönüşüm performansı artırabilirdi.
+2. **Log dönüşümü sınırlı denendi.** Çarpık girdilere log1p yalnızca Ridge modelinde uygulanmış ve CV R² 0,684'ten 0,660'a düşmüştür. Diğer modellerde denenmemiştir.
 
-3. **Çoklu karşılaştırma düzeltmesi yapılmamıştır.** Model karşılaştırmalarında Holm düzeltmesi uygulanmamıştır. Üst üç modelin farkının gerçek olmayabileceği bu nedenle tam olarak dışlanamaz.
+3. **Çoklu karşılaştırma.** Holm düzeltmesi regresyonda ilk üç model için uygulanmıştır. Sınıflandırma notebook'undaki ikili testler düzeltilmemiş ham p değerleridir.
 
 4. **Veri kalitesi.** Central African Republic'teki anomali ve yaklaşık %16,5 eksik olan okuryazarlık verisi, sonuçları etkileyebilir. Bazı göstergelerin ülkeler arası tanımsal farkları da olabilir.
 

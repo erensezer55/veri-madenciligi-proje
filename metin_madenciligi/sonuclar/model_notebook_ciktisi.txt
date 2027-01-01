@@ -1,0 +1,185 @@
+=== kod hücresi 1
+/kaggle/input/datasets/ahmeterensezer/metin-madenciligi11
+
+=== kod hücresi 2
+Writing ortak.py
+
+=== kod hücresi 3
+Writing 01_ayirma.py
+
+=== kod hücresi 4
+Eğitim: 200 | Ayrık test: 50 | çakışma yok (id ve özet hash)
+Havuz: 3453
+
+egitim: ilgili=125 CIKAR=75
+{'PRIM': 26, 'HASAR': 13, 'REZERV': 10, 'MORTALITE': 10, 'RISK': 54, 'DIGER': 25}
+
+test: ilgili=25 CIKAR=25
+{'PRIM': 4, 'HASAR': 4, 'REZERV': 0, 'MORTALITE': 3, 'RISK': 10, 'DIGER': 6}
+
+İnsan-Claude (48 özet)
+birebir: 21 kappa: 0.316
+ilgili/CIKAR uyumu: 0.792 kappa: 0.575
+en az bir ortak: 26
+
+=== kod hücresi 5
+Writing 02_ikili.py
+
+=== kod hücresi 6
+ÇAPRAZ DOĞRULAMA (200) - Claude etiketleriyle uyum, ort (std)
+en_sik_sinif {'dogruluk': '0.625 (0.000)', 'dengeli_dogruluk': '0.500 (0.000)', 'f1_ilgili': '0.769 (0.000)', 'f1_cikar': '0.000 (0.000)', 'makro_f1': '0.385 (0.000)', 'kappa': '0.000 (0.000)'}
+tfidf_lojistik {'dogruluk': '0.712 (0.021)', 'dengeli_dogruluk': '0.676 (0.024)', 'f1_ilgili': '0.780 (0.015)', 'f1_cikar': '0.581 (0.035)', 'makro_f1': '0.680 (0.025)', 'kappa': '0.364 (0.049)'}
+Ortalama karışıklık [satır=Claude CIKAR,ilgili; sütun=model]:
+ [[ 40.   35. ]
+ [ 22.7 102.3]]
+
+AYRIK 50
+             karsilastirma  n  dogruluk  dengeli_dogruluk  f1_ilgili  f1_cikar  makro_f1  kappa  dogruluk_alt95  dogruluk_ust95
+       model - Claude (50) 50     0.700             0.700      0.681     0.717     0.699  0.400           0.580           0.820
+       model - Claude (48) 48     0.688             0.690      0.681     0.694     0.687  0.377           0.542           0.812
+        model - insan (48) 48     0.521             0.551      0.596     0.410     0.503  0.077           0.375           0.667
+       Claude - insan (48) 48     0.792             0.857      0.833     0.722     0.778  0.575           0.667           0.896
+en sık sınıf - Claude (50) 50     0.500             0.500      0.667     0.000     0.333  0.000           0.360           0.640
+ en sık sınıf - insan (48) 48     0.729             0.500      0.843     0.000     0.422  0.000           0.604           0.854
+
+Sözlük boyutu: 2906
+İlgili yönünde: claims, ruin, reinsurance, claim, premium, insurance, insurers, surplus, risk, insurer, risks, stochastic, premiums, market, cyber, company, process, portfolio, contracts, investment
+CIKAR yönünde: finance, patients, evy, systems, evy processes, experiments, health, weak, series, clinical, treatment, credit, application, learning, engineering, insights, data, banking, effects, years
+
+=== kod hücresi 7
+Writing 03_konu.py
+
+=== kod hücresi 8
+Konu eğitim kayıtları: 125 | iki etiketli: 13
+
+ÇAPRAZ DOĞRULAMA - Claude etiketleriyle uyum, ort (std)
+en_sik_etiket {'makro_f1': '0.101 (0.000)', 'mikro_f1': '0.411 (0.000)', 'birebir': '0.376 (0.000)', 'en_az_bir_ortak': '0.432 (0.000)'}
+tfidf_lojistik {'makro_f1': '0.508 (0.040)', 'mikro_f1': '0.613 (0.018)', 'birebir': '0.552 (0.021)', 'en_az_bir_ortak': '0.645 (0.018)'}
+tum_etiketler {'makro_f1': '0.294 (0.000)', 'mikro_f1': '0.311 (0.000)', 'birebir': '0.000 (0.000)', 'en_az_bir_ortak': '1.000 (0.000)'}
+
+   etiket  ornek    f1  f1_std  f1_min  f1_max  kesinlik  duyarlilik
+     PRIM     26 0.419   0.053   0.348   0.481     0.442       0.400
+    HASAR     13 0.259   0.094   0.125   0.400     0.509       0.177
+   REZERV     10 0.343   0.166   0.000   0.462     0.875       0.220
+MORTALITE     10 0.671   0.078   0.571   0.750     1.000       0.510
+     RISK     54 0.761   0.014   0.742   0.778     0.668       0.885
+    DIGER     25 0.595   0.041   0.500   0.638     0.668       0.540
+
+UÇTAN UCA
+      karsilastirma  n  birebir  birebir_oran  kappa  en_az_bir_ortak
+model - Claude (50) 50       32         0.640  0.462               32
+model - Claude (48) 48       30         0.625  0.453               30
+ model - insan (48) 48       15         0.312  0.150               19
+Claude - insan (48) 48       21         0.438  0.316               26
+
+Konu modeli, Claude'un ilgili dediği test kayıtları: {'n': 25.0, 'makro_f1_testte_bulunan_etiketler': 0.71, 'mikro_f1': 0.717, 'birebir': 18.0, 'en_az_bir_ortak': 18.0}
+
+Karışıklık insan(satır)-model(sütun) [CIKAR, ilgili]:
+ [[ 8  5]
+ [18 17]]
+Karışıklık Claude(satır)-model(sütun):
+ [[17  6]
+ [ 9 16]]
+Karışıklık insan(satır)-Claude(sütun):
+ [[13  0]
+ [10 25]]
+
+=== kod hücresi 9
+Writing 04_konu_modelleme.py
+
+=== kod hücresi 10
+Belge x terim: (3453, 6115)
+ k  npmi  kararlilik
+ 4 0.160       0.622
+ 5 0.237       0.847
+ 6 0.231       0.862
+ 7 0.241       0.827
+ 8 0.253       0.611
+ 9 0.248       0.741
+10 0.244       0.610
+11 0.248       0.673
+12 0.258       0.749
+
+NPMI kuralına göre k = 12 | şema karşılaştırması için k = 7
+
+=== k=7 ===
+0: n=610 (17.7%) distribution, distributions, tail, estimation, dependence, multivariate, random, claims, loss, extreme
+1: n=358 (10.4%) ruin, probability, process, processes, probabilities, risk, time, evy, brownian, parisian
+2: n=724 (21.0%) risk, market, pricing, financial, portfolio, price, risks, capital, solvency, contracts
+3: n=799 (23.1%) learning, ai, machine, detection, performance, systems, neural, language, network, information
+4: n=254 (7.4%) mortality, forecasting, life, rates, forecast, forecasts, age-specific, age, expectancy, death
+5: n=320 (9.3%) optimal, reinsurance, dividend, strategy, value, control, function, expected, investment, company
+6: n=388 (11.2%) health, treatment, effects, care, patients, effect, causal, outcomes, healthcare, medical
+
+Çapraz tablo (250; iki etiketliler iki sütunda da sayılır):
+ etiket      CIKAR  DIGER  HASAR  MORTALITE  PRIM  REZERV  RISK
+nmf_konusu                                                    
+0              19      2     11          0     2       5     6
+1              11      0      0          0     0       2    21
+2               8      4      2          0    20       3    19
+3              26     15      2          1     6       0     1
+4               9      1      1         12     2       0     2
+5               6      2      0          0     0       0    15
+6              21      7      1          0     0       0     0
+{'k': 7.0, 'n_tek_etiketli': 235.0, 'nmi': 0.27, 'ari': 0.1, 'saflik': 0.532, 'en_sik_sinif_saflik': 0.426, 'n_ilgili_tek': 135.0, 'nmi_ilgili': 0.421, 'ari_ilgili': 0.233}
+
+=== k=12 ===
+0: n=345 (10.0%) tail, distribution, distributions, estimation, asymptotic, random, estimators, estimator, multivariate, extreme
+1: n=206 (6.0%) ruin, probability, probabilities, risk, brownian, asymptotic, asymptotics, parisian, initial, process
+2: n=256 (7.4%) optimal, reinsurance, investment, utility, insurer, stochastic, wealth, equilibrium, strategy, equation
+3: n=372 (10.8%) learning, machine, neural, deep, network, networks, performance, detection, prediction, fraud
+4: n=216 (6.3%) mortality, forecasting, life, rates, forecast, age-specific, forecasts, age, expectancy, death
+5: n=105 (3.0%) dividend, optimal, dividends, value, strategy, company, function, discounted, payments, barrier
+6: n=315 (9.1%) health, treatment, effects, care, patients, healthcare, effect, outcomes, causal, medical
+7: n=286 (8.3%) pricing, price, annuity, market, annuities, variable, hedging, valuation, life, guaranteed
+8: n=248 (7.2%) claims, claim, reserving, loss, modeling, frequency, severity, bayesian, poisson, reserves
+9: n=197 (5.7%) processes, process, evy, negative, spectrally, time, poisson, applications, levy, times
+10: n=421 (12.2%) risk, measures, risks, capital, financial, solvency, measure, losses, portfolio, cyber
+11: n=486 (14.1%) ai, systems, language, llms, agents, information, framework, domain, large, evaluation
+
+Çapraz tablo (250; iki etiketliler iki sütunda da sayılır):
+ etiket      CIKAR  DIGER  HASAR  MORTALITE  PRIM  REZERV  RISK
+nmf_konusu                                                    
+0              15      1      4          0     0       1     0
+1               2      0      0          0     0       0    13
+2               3      2      0          0     4       1    11
+3              14      4      3          2     5       0     2
+4               8      1      0         11     2       0     0
+5               2      0      0          0     0       0     7
+6              16      7      0          0     0       0     0
+7               3      1      0          0     8       1     5
+8               2      1      7          0     4       3     1
+9              11      1      0          0     0       3     9
+10             10      1      3          0     6       1    15
+11             14     12      0          0     1       0     1
+{'k': 12.0, 'n_tek_etiketli': 235.0, 'nmi': 0.297, 'ari': 0.086, 'saflik': 0.566, 'en_sik_sinif_saflik': 0.426, 'n_ilgili_tek': 135.0, 'nmi_ilgili': 0.447, 'ari_ilgili': 0.187}
+
+=== kod hücresi 11
+Writing 05_hata_inceleme.py
+
+=== kod hücresi 12
+insan: ilgili=35 / 48
+claude: ilgili=25 / 48
+model: ilgili=22 / 48
+
+İnsan ilgili, model CIKAR: 18 | bunların Claude'da da CIKAR olanı: 9
+İnsan CIKAR, model ilgili: 5 | bunların Claude'da CIKAR olanı: 5
+
+- 1902.06792 | insan=DIGER | claude=CIKAR | Short and Long-term Pattern Discovery Over Large-Scale Geo-Spatiotemporal Data
+- 2003.03466 | insan=MORTALITE;HASAR | claude=HASAR | Deep learning for prediction of population health costs
+- 1203.3031 | insan=MORTALITE;PRIM | claude=RISK | Using Decision Tree Learner to Classify Solvency Position for Thai Non-life Insurance Companies
+- 2411.16902 | insan=RISK;MORTALITE | claude=CIKAR | Bounding causal effects with an unknown mixture of informative and non-informative missingness
+- 1905.12852 | insan=HASAR;PRIM | claude=CIKAR | A New Mixed Generalized Negative Binomial Distribution
+- 2102.02142 | insan=RISK | claude=DIGER | The Great Equalizer: Medicare and the Geography of Consumer Financial Strain
+- 1510.00179 | insan=HASAR | claude=CIKAR | Modeling extreme values by the residual coefficient of variation
+- 2004.02296 | insan=MORTALITE;PRIM | claude=DIGER | Effects of the Affordable Care Act Dependent Coverage Mandate on Health Insurance Coverage for Individuals in Same-Sex Couples
+- 2111.15618 | insan=MORTALITE;PRIM | claude=CIKAR | Analise Demografica e Socioeconomica do Uso e do Acesso a Medicamentos Antidepressivos no Brasil
+- 2409.16127 | insan=RISK | claude=CIKAR | Navigating Uncertainty: Risk-Averse vs. Risk-Prone Strategies in Populations Facing Demographic and Environmental Stochasticity
+- 1802.09630 | insan=PRIM;RISK | claude=CIKAR | Searching for, and quantifying, non-convexity of functions
+- 1810.01195 | insan=MORTALITE | claude=MORTALITE | High-dimensional functional time series forecasting: An application to age-specific mortality rates
+- 2611.18802 | insan=MORTALITE | claude=MORTALITE;RISK | Actuarial-Informed Neural Networks: Constrained Deep Learning for Sex-Specific Multi-Population Longevity Forecasting
+- 2006.00447 | insan=HASAR;RISK | claude=CIKAR | Cox Point Process Regression
+- 2212.10320 | insan=DIGER | claude=CIKAR | Construction of extra-large scale screening tools for risks of severe mental illnesses using real world healthcare data
+- 2208.04688 | insan=PRIM | claude=DIGER | Connected Vehicle Platforms for Dynamic Insurance
+- 2107.03883 | insan=PRIM;RISK | claude=HASAR | Moment-based density and risk estimation from grouped summary statistics
+- 2507.08193 | insan=DIGER | claude=HASAR | Entity-Specific Cyber Risk Assessment using InsurTech Empowered Risk Factors

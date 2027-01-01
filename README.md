@@ -1,4 +1,11 @@
-# Veri Madenciliği Projesi: Dünya Bankası Verisiyle Gelir Grubu Sınıflandırması ve Yaşam Beklentisi Regresyonu
+# Veri Madenciliği Projeleri
+
+Bu depoda iki ders projesi vardır:
+
+1. **Gelir grubu sınıflandırması ve yaşam beklentisi regresyonu** (bu sayfa ve `kod/`, `sonuclar/`).
+2. **Sigorta ve aktüerya arXiv özetlerinde konu etiketleme:** [metin_madenciligi/](metin_madenciligi/).
+
+## Proje 1: Dünya Bankası Verisiyle Gelir Grubu Sınıflandırması ve Yaşam Beklentisi Regresyonu
 
 Bu proje, 217 ekonomi için 2000–2023 yıllarını kapsayan bir ülke-yıl panelinde iki görev yapar:
 
@@ -45,13 +52,14 @@ Veriyi yeniden üretmek için `kod/veri\_toplama\_v2.py` kullanılır. İnternet
 
 **Regresyon (yaşam beklentisi)**
 
-* Nihai model Extra Trees (varsayılan parametreler). 2019–2023 test: R² 0.750, MAE 2.66 yıl, RMSE 3.82, MAPE %4.0.
-* Ülke bazlı CV R²: 0.705 (Extra Trees). Dummy: -0.005.
-* Rastgele bölmede ağaç modellerinde R² 0.14–0.19 daha yüksek. Ülke kimliği sızıntısı.
-* Hiperparametre ayarı yine test'te düşürdü (Extra Trees 0.750 → 0.700).
-* Yıllık yeniden eğitimde ortalama R² 0.848, MAE 2.0 yıl. Sabit modelde 0.747.
-* Permütasyon önemi: elektrik erişimi (0.739), diğerleri 0.05–0.12.
-* En büyük hatalar küçük ada devletlerinde ve kriz ülkelerinde (Central African Republic 17 yıl, Nauru, Bolivia).
+* Nihai model CatBoost (ülke bazlı CV'ye göre). 2019–2023 test: R² 0.763, MAE 2.74 yıl, RMSE 3.72, MAPE %4.1.
+* Ülke bazlı CV R² (10 kat): CatBoost 0.722, Extra Trees 0.719, Gradient Boosting 0.707. Dummy: -0.011. İlk üç model istatistiksel olarak ayrışmıyor (Holm p ≥ 0.49).
+* Extra Trees testte R² 0.750, MAE 2.66 yıl.
+* Rastgele bölmede ağaç modellerinde R² yaklaşık 0.11–0.19 daha yüksek. Ülke kimliği sızıntısı.
+* Hiperparametre ayarı CV'de iyileşme sağladı, test'te düşürdü (Extra Trees 0.750 → 0.715).
+* Yıllık yeniden eğitimde (CatBoost) 2019–2023 ortalama R² 0.80, MAE 2.5 yıl. Sabit modelde 0.76 ve 2.7 yıl.
+* Permütasyon önemi: elektrik erişimi (0.728), kentleşme (0.163), sağlık harcaması (0.103), diğerleri yaklaşık 0.06.
+* En büyük hatalar: Central African Republic (17.5 yıl), Nauru, Bolivia.
 
 ## Sınırlılıklar
 
@@ -70,7 +78,7 @@ Veriler Dünya Bankası'nın açık veri koşullarına tabidir. Her gösterge i�
 
 ## Sürüm notu
 
-Sınıflandırma ve regresyon sonuçları 10 katlı nihai modda (FAST_MODE = False) üretildi.
+Sınıflandırma ve regresyon sonuçları 10 katlı nihai modda (FAST_MODE = False) üretildi. Ham çıktılar `sonuclar/*/*_ciktisi.txt` dosyalarındadır. `sonuclar/regresyon/eski_5kat/` ve `kaggle_son_calistirma_5kat/` klasörleri eski ara sürümlerdir.
 
 
 

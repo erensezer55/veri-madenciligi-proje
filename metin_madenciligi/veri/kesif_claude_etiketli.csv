@@ -1,0 +1,1165 @@
+﻿"id","title","abstract","categories","update_date","license","ozet_hash","etiket","etiket_notu","etiket_kaynagi"
+"2502.01829","Designing Technologies for Value-based Mental Healthcare: Centering
+  Clinicians' Perspectives on Outcomes Data Specification, Collection, and Use","  Health information technologies are transforming how mental healthcare is
+paid for through value-based care programs, which tie payment to data
+quantifying care outcomes. But, it is unclear what outcomes data these
+technologies should store, how to engage users in data collection, and how
+outcomes data can improve care. Given these challenges, we conducted interviews
+with 30 U.S.-based mental health clinicians to explore the design space of
+health information technologies that support outcomes data specification,
+collection, and use in value-based mental healthcare. Our findings center
+clinicians' perspectives on aligning outcomes data for payment programs and
+care; opportunities for health technologies and personal devices to improve
+data collection; and considerations for using outcomes data to hold
+stakeholders including clinicians, health insurers, and social services
+financially accountable in value-based mental healthcare. We conclude with
+implications for future research designing and developing technologies
+supporting value-based care across stakeholders involved with mental health
+service delivery.
+","cs.HC","2025-02-05","http://creativecommons.org/licenses/by/4.0/","06fa382210c336ccc13b831996771129","CIKAR","Ruh sağlığında değer temelli ödeme; sigortacı yalnızca paydaş","claude"
+"2010.07383","Optimal Insurance under Maxmin Expected Utility","  We examine a problem of demand for insurance indemnification, when the
+insured is sensitive to ambiguity and behaves according to the Maxmin-Expected
+Utility model of Gilboa and Schmeidler (1989), whereas the insurer is a
+(risk-averse or risk-neutral) Expected-Utility maximizer. We characterize
+optimal indemnity functions both with and without the customary ex ante
+no-sabotage requirement on feasible indemnities, and for both concave and
+linear utility functions for the two agents. This allows us to provide a
+unifying framework in which we examine the effects of the no-sabotage
+condition, marginal utility of wealth, belief heterogeneity, as well as
+ambiguity (multiplicity of priors) on the structure of optimal indemnity
+functions. In particular, we show how the singularity in beliefs leads to an
+optimal indemnity function that involves full insurance on an event to which
+the insurer assigns zero probability, while the decision maker assigns a
+positive probability. We examine several illustrative examples, and we provide
+numerical studies for the case of a Wasserstein and a Renyi ambiguity set.
+","q-fin.RM econ.TH q-fin.MF","2020-10-16","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","3378f0f5274a166681d2284b305361cf","DIGER","Sigorta talebi ve optimal tazminat fonksiyonu tasarımı","claude"
+"1701.01891","Pricing insurance drawdown-type contracts with underlying L\'evy assets","  In this paper we consider some insurance policies related to drawdown and
+drawup events of log-returns for an underlying asset modeled by a spectrally
+negative geometric L\'evy process. We consider four contracts, three of which
+were introduced in Zhang et al. (2013) for a geometric Brownian motion. The
+first one is an insurance contract where the protection buyer pays a constant
+premium until the drawdown of fixed size of log-returns occurs. In return
+he/she receives a certain insured amount at the drawdown epoch. The next
+insurance contract provides protection from any specified drawdown with a
+drawup contingency. This contract expires early if a certain fixed drawup event
+occurs prior to the fixed drawdown. The last two contracts are extensions of
+the previous ones by an additional cancellation feature which allows the
+investor to terminate the contract earlier. We focus on two problems:
+calculating the fair premium $p$ for the basic contracts and identifying the
+optimal stopping rule for the policies with the cancellation feature. To do
+this we solve some two-sided exit problems related to drawdown and drawup of
+spectrally negative L\'evy processes, which is of independent mathematical
+interest. We also heavily rely on the theory of optimal stopping.
+","q-fin.PR math.PR","2017-10-10","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","05ba719b3b5a583a59b103a6c8234de4","PRIM","Drawdown sigorta sözleşmelerinin adil primi","claude"
+"2009.09572","Volterra mortality model: Actuarial valuation and risk management with
+  long-range dependence","  While abundant empirical studies support the long-range dependence (LRD) of
+mortality rates, the corresponding impact on mortality securities are largely
+unknown due to the lack of appropriate tractable models for valuation and risk
+management purposes. We propose a novel class of Volterra mortality models that
+incorporate LRD into the actuarial valuation, retain tractability, and are
+consistent with the existing continuous-time affine mortality models. We derive
+the survival probability in closed-form solution by taking into account of the
+historical health records. The flexibility and tractability of the models make
+them useful in valuing mortality-related products such as death benefits,
+annuities, longevity bonds, and many others, as well as offering optimal
+mean-variance mortality hedging rules. Numerical studies are conducted to
+examine the effect of incorporating LRD into mortality rates on various
+insurance products and hedging efficiency.
+","q-fin.MF q-fin.RM","2020-09-22","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","cc2f85c1a26e44c0bf06f6b7116395e1","DIGER","Üç konu: mortalite, ürün değerlemesi, risk yönetimi","claude"
+"1308.2572","Achieving Speedup in Aggregate Risk Analysis using Multiple GPUs","  Stochastic simulation techniques employed for the analysis of portfolios of
+insurance/reinsurance risk, often referred to as `Aggregate Risk Analysis', can
+benefit from exploiting state-of-the-art high-performance computing platforms.
+In this paper, parallel methods to speed-up aggregate risk analysis for
+supporting real-time pricing are explored. An algorithm for analysing aggregate
+risk is proposed and implemented for multi-core CPUs and for many-core GPUs.
+Experimental studies indicate that GPUs offer a feasible alternative solution
+over traditional high-performance computing systems. A simulation of 1,000,000
+trials with 1,000 catastrophic events per trial on a typical exposure set and
+contract structure is performed in less than 5 seconds on a multiple GPU
+platform. The key result is that the multiple GPU implementation can be used in
+real-time pricing scenarios as it is approximately 77x times faster than the
+sequential counterpart implemented on a CPU.
+","cs.DC cs.CE cs.DS q-fin.RM","2013-08-19","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","fe83da65e68429fd31b5014abddc7cb1","PRIM;RISK","Reasürans portföyünde toplam risk simülasyonu ve fiyatlama","claude"
+"0908.4538","Optimal reinsurance/investment problems for general insurance models","  In this paper the utility optimization problem for a general insurance model
+is studied. The reserve process of the insurance company is described by a
+stochastic differential equation driven by a Brownian motion and a Poisson
+random measure, representing the randomness from the financial market and the
+insurance claims, respectively. The random safety loading and stochastic
+interest rates are allowed in the model so that the reserve process is
+non-Markovian in general. The insurance company can manage the reserves through
+both portfolios of the investment and a reinsurance policy to optimize a
+certain utility function, defined in a generic way. The main feature of the
+problem lies in the intrinsic constraint on the part of reinsurance policy,
+which is only proportional to the claim-size instead of the current level of
+reserve, and hence it is quite different from the optimal
+investment/consumption problem with constraints in finance. Necessary and
+sufficient conditions for both well posedness and solvability will be given by
+modifying the ``duality method'' in finance and with the help of the
+solvability of a special type of backward stochastic differential equations.
+","math.PR q-fin.PM","2009-09-01","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","187c4fb0b9723920a2009a2cb879051f","RISK","Optimal reasürans ve yatırım","claude"
+"2501.13143","Higher-Order Ambiguity Attitudes","  We introduce a model-free preference under ambiguity, as a primitive trait of
+behavior, which we apply once as well as repeatedly. Its single and double
+application yield simple, easily interpretable definitions of ambiguity
+aversion and ambiguity prudence. We derive their implications within canonical
+models for decision under risk and ambiguity. We establish in particular that
+our new definition of ambiguity prudence is equivalent to a positive third
+derivative of: (i) the capacity in the Choquet expected utility model, (ii) the
+dual conjugate of the divergence function under variational divergence
+preferences and (iii) the ambiguity attitude function in the smooth ambiguity
+model. We show that our definition of ambiguity prudent behavior may be
+naturally linked to an optimal insurance problem under ambiguity.
+","q-fin.RM math.OC math.PR","2025-01-24","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","5a157e10dea53a08e12aee6f70808a44","CIKAR","Belirsizlik tutumları; sigorta yalnızca olası bağlantı","claude"
+"2511.17554","Beyond the Rubric: Cultural Misalignment in LLM Benchmarks for Sexual and Reproductive Health","Large Language Models (LLMs) have been positioned as having the potential to expand access to health information in the Global South, yet their evaluation remains heavily dependent on benchmarks designed around Western norms. We present insights from a preliminary benchmarking exercise with a chatbot for sexual and reproductive health (SRH) for an underserved community in India. We evaluated using HealthBench, a benchmark for conversational health models by OpenAI. We extracted 637 SRH queries from the dataset and evaluated on the 330 single-turn conversations. Responses were evaluated using HealthBench's rubric-based automated grader, which rated responses consistently low. However, qualitative analysis by trained annotators and public health experts revealed that many responses were actually culturally appropriate and medically accurate. We highlight recurring issues, particularly a Western bias, such as for legal framing and norms (e.g., breastfeeding in public), diet assumptions (e.g., fish safe to eat during pregnancy), and costs (e.g., insurance models). Our findings demonstrate the limitations of current benchmarks in capturing the effectiveness of systems built for different cultural and healthcare contexts. We argue for the development of culturally adaptive evaluation frameworks that meet quality standards while recognizing needs of diverse populations.","cs.CY cs.CL","2025-12-01","http://creativecommons.org/licenses/by/4.0/","73924b1fa5a55e323fe43ed988ba6322","CIKAR","LLM değerlendirmesi; sigorta yalnızca örnek","claude"
+"2403.16673","Quasi-randomization tests for network interference: a random graph approach","Network interference occurs when the treatment status of one unit affects the potential outcomes of other units, giving rise to spillover effects that are difficult to test for. We propose treating the network as a random variable rather than a fixed quantity to address this challenge. This overcomes a key challenge of non-imputability of potential outcomes under the null and avoids the computational intractability of existing conditional randomization tests. Our quasi-randomization test builds the null distribution of no spillover effects using random graph null models, is exactly valid in finite samples under mild assumptions on the network-generating process, and offers substantially improved power over existing methods, particularly in cluster-randomized trials. We validate our approach via simulation and illustrate it by testing for interference in a weather insurance adoption experiment in rural China.","stat.ME econ.EM","2026-06-11","http://creativecommons.org/licenses/by/4.0/","383d6fde743422e3740b2fc3167bb70d","CIKAR","Ağ etkisi testi; sigorta yalnızca uygulama örneği","claude"
+"2206.09441","Estimating the finite-time ruin probability of a surplus with a long
+  memory via Malliavin calculus","  We consider a surplus process of drifted fractional Brownian motion with the
+Hurst index $H>1/2$, which appears as a functional limit of drifted compound
+Poisson risk models with correlated claims, and this is a kind of
+representation of a surplus with a long memory. Our interest is to construct
+confidence intervals of the ruin probability of the surplus when the volatility
+parameter is unknown. We will obtain the derivative of the ruin probability
+w.r.t. the volatility parameter via Malliavin calculus, and apply the delta
+method to identify the asymptotic distribution of an estimated ruin
+probability.
+","math.ST math.PR stat.TH","2022-06-22","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","9fa50ea35d7bd4d43eaacfbcdb02c927","RISK","Sonlu zamanlı iflas olasılığı","claude"
+"2306.13208","Consumption Partial Insurance in the Presence of Tail Income Risk","We propose a simple framework to measure consumption insurance against income shocks that accounts for higher-order moments of the income distribution. We derive a nonlinear consumption function in which the extent of insurance varies with both the sign and magnitude of shocks. Using recent PSID data, we estimate an asymmetric pass-through of bad versus good permanent shocks - 17% of a 3 sigma negative shock transmits to consumption versus 9% of an equal-sized positive shock - with greater pass-through as shocks worsen. These consumption transmission rates further vary by age, wealth, and along the income distribution. Our results align with survey responses to hypothetical events and suggest that tail risk matters substantially for consumption.","econ.GN q-fin.EC","2025-11-13","http://creativecommons.org/licenses/by/4.0/","290821aac71ed7023ad220a608cd75c3","CIKAR","Tüketim sigortası iktisadi kavram, sigorta ürünü değil","claude"
+"1207.5164","Two-parameter Sample Path Large Deviations for Infinite Server Queues","  Let $Q_{\lambda}(t,y) $ be the number of people present at time $t$ with $y$
+units of remaining service time in an infinite server system with arrival rate
+equal to $\lambda>0$. In the presence of a non-lattice renewal arrival process
+and assuming that the service times have a continuous distribution, we obtain a
+large deviations principle for $Q_{\lambda}(\cdot) /\lambda$ under the topology
+of uniform convergence on $[0,T]\times\lbrack0,\infty)$. We illustrate our
+results by obtaining the most likely path, represented as a surface, to ruin in
+life insurance portfolios, and also we obtain the most likely surfaces to
+overflow in the setting of loss queues.
+","math.PR","2012-07-24","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","923c2fa62fb939b42641f0a23c5a3805","CIKAR","SINIRDA: kuyruk teorisi; hayat sigortası yalnızca örnek","claude"
+"2203.12750","Copula-based Modeling for IBNR Claim Loss Reserving","  There are growing concerns for reserves estimation of incurred but not
+reported (IBNR) claims in actuarial sciences. In this paper, we propose a
+copula-based dependency model to capture the relationship between two main IBNR
+reserve variables, i.e., the time between two successive occurrences and delay
+time. A maximum likelihood estimation method is used to estimate the parameters
+of the model. A simulation study is conducted to evaluate the validity of the
+theoretical results. Moreover, the proposed method is applied to predict the
+number of claims for the next years of a portfolio from a major automobile
+insurer and is compared to the classical CL model forecasting.
+","stat.AP","2022-03-25","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","acdb58ad3ff63aac8025a32f80fdb564","REZERV","IBNR rezervi","claude"
+"2103.03635","Autocalibration and Tweedie-dominance for Insurance Pricing with Machine
+  Learning","  Boosting techniques and neural networks are particularly effective machine
+learning methods for insurance pricing. Often in practice, there are
+nevertheless endless debates about the choice of the right loss function to be
+used to train the machine learning model, as well as about the appropriate
+metric to assess the performances of competing models. Also, the sum of fitted
+values can depart from the observed totals to a large extent and this often
+confuses actuarial analysts. The lack of balance inherent to training models by
+minimizing deviance outside the familiar GLM with canonical link setting has
+been empirically documented in W\""uthrich (2019, 2020) who attributes it to the
+early stopping rule in gradient descent methods for model fitting. The present
+paper aims to further study this phenomenon when learning proceeds by
+minimizing Tweedie deviance. It is shown that minimizing deviance involves a
+trade-off between the integral of weighted differences of lower partial moments
+and the bias measured on a specific scale. Autocalibration is then proposed as
+a remedy. This new method to correct for bias adds an extra local GLM step to
+the analysis. Theoretically, it is shown that it implements the autocalibration
+concept in pure premium calculation and ensures that balance also holds on a
+local scale, not only at portfolio level as with existing bias-correction
+techniques. The convex order appears to be the natural tool to compare
+competing models, putting a new light on the diagnostic graphs and associated
+metrics proposed by Denuit et al. (2019).
+","stat.ML cs.LG econ.EM","2021-07-12","http://creativecommons.org/licenses/by/4.0/","29b9917423ce6837c91bb1cec454149e","PRIM","Makine öğrenmesiyle prim hesabında yanlılık düzeltme","claude"
+"1103.2872","Extreme value analysis of actuarial risks: estimation and model
+  validation","  We give an overview of several aspects arising in the statistical analysis of
+extreme risks with actuarial applications in view. In particular it is
+demonstrated that empirical process theory is a very powerful tool, both for
+the asymptotic analysis of extreme value estimators and to devise tools for the
+validation of the underlying model assumptions. While the focus of the paper is
+on univariate tail risk analysis, the basic ideas of the analysis of the
+extremal dependence between different risks are also outlined. Here we
+emphasize some of the limitation of classical multivariate extreme value theory
+and sketch how a different model proposed by Ledford and Tawn can help to avoid
+pitfalls. Finally, these theoretical results are used to analyze a data set of
+large claim sizes from health insurance.
+","stat.ME stat.AP","2015-03-19","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","863bb131ec371b24ea4e39cc0fa6c410","HASAR","Aktüeryal uç riskler, büyük hasar tutarları","claude"
+"1401.8026","Elimination of systemic risk in financial networks by means of a
+  systemic risk transaction tax","  Financial markets are exposed to systemic risk (SR), the risk that a major
+fraction of the system ceases to function, and collapses. It has recently
+become possible to quantify SR in terms of underlying financial networks where
+nodes represent financial institutions, and links capture the size and maturity
+of assets (loans), liabilities, and other obligations, such as derivatives. We
+demonstrate that it is possible to quantify the share of SR that individual
+liabilities within a financial network contribute to the overall SR. We use
+empirical data of nationwide interbank liabilities to show that the marginal
+contribution to overall SR of liabilities for a given size varies by a factor
+of a thousand. We propose a tax on individual transactions that is proportional
+to their marginal contribution to overall SR. If a transaction does not
+increase SR it is tax-free. With an agent-based model (CRISIS macro-financial
+model) we demonstrate that the proposed ""Systemic Risk Tax"" (SRT) leads to a
+self-organised restructuring of financial networks that are practically free of
+SR. The SRT can be seen as an insurance for the public against costs arising
+from cascading failure. ABM predictions are shown to be in remarkable agreement
+with the empirical data and can be used to understand the relation of credit
+risk and SR.
+","q-fin.RM","2016-10-03","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","9f6c58b8b4f6786038031071ee14da33","CIKAR","Bankalar arası sistemik risk vergisi","claude"
+"1507.01853","Rapidly bounding the exceedance probabilities of high aggregate losses","  We consider the task of assessing the righthand tail of an insurer's loss
+distribution for some specified period, such as a year. We present and analyse
+six different approaches: four upper bounds, and two approximations. We examine
+these approaches under a variety of conditions, using a large event loss table
+for US hurricanes. For its combination of tightness and computational speed, we
+favour the Moment bound. We also consider the appropriate size of Monte Carlo
+simulations, and the imposition of a cap on single event losses. We strongly
+favour the Gamma distribution as a flexible model for single event losses, for
+its tractable form in all of the methods we analyse, its generalisability, and
+because of the ease with which a cap on losses can be incorporated.
+","stat.AP","2015-07-08","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","a1928006d3d50bfa13a8946ef3fb3eb3","HASAR;RISK","Sigortacının toplam hasar kuyruğu","claude"
+"1909.02403","Predictive Claim Scores for Dynamic Multi-Product Risk Classification in
+  Insurance","  It has become standard practice in the non-life insurance industry to employ
+Generalized Linear Models (GLMs) for insurance pricing. However, these GLMs
+traditionally work only with a priori characteristics of policyholders, while
+nowadays we increasingly have a posteriori information of individual customers
+available, sometimes even across multiple product categories. In this paper, we
+therefore consider a dynamic claim score to capture this a posteriori
+information over several product lines. More specifically, we extend the
+Bonus-Malus-panel model of Boucher and Inoussa (2014) and Boucher and Pigeon
+(2018) to include claim scores from other product categories and to allow for
+non-linear effects of these scores. The application of the resulting
+multi-product framework to a Dutch property and casualty insurance portfolio
+shows that the claims experience of individual customers can have a significant
+impact on the risk classification and that it can be very profitable to account
+for it.
+","stat.AP","2021-01-26","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","d0bc9cc4492ea1a8f4100e45cebfe29a","PRIM;HASAR","Hasar skoru ve bonus-malus","claude"
+"2412.14916","From Point to probabilistic gradient boosting for claim frequency and severity prediction","Gradient boosting for decision tree algorithms are increasingly used in actuarial applications as they show superior predictive performance over traditional generalised linear models. Many enhancements to the first gradient boosting machine algorithm exist. We present in a unified notation, and contrast, all the existing point and probabilistic gradient boosting for decision tree algorithms: GBM, XGBoost, DART, LightGBM, CatBoost, EGBM, PGBM, XGBoostLSS, cyclic GBM, and NGBoost. In this comprehensive numerical study, we compare their performance on five publicly available datasets for claim frequency and severity, of various sizes and comprising different numbers of (high cardinality) categorical variables. We explain how varying exposure-to-risk can be handled with boosting in frequency models. We compare the algorithms on the basis of computational efficiency, predictive performance, and model adequacy. LightGBM and XGBoostLSS win in terms of computational efficiency. CatBoost sometimes improves predictive performance, especially in the presence of high cardinality categorical variables, common in actuarial science. The fully interpretable EGBM achieves competitive predictive performance compared to the black box algorithms considered. We find that there is no trade-off between model adequacy and predictive accuracy: both are achievable simultaneously.","stat.ML cs.LG","2025-08-05","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","74bcde93e7c6ae25d634381542336b97","HASAR","Hasar sıklığı ve şiddeti tahmini","claude"
+"1908.05534","Mean-variance hedging of unit linked life insurance contracts in a
+  jump-diffusion model","  We consider a time-consistent mean-variance portfolio selection problem of an
+insurer and allow for the incorporation of basis (mortality) risk. The optimal
+solution is identified with a Nash subgame perfect equilibrium. We characterize
+an optimal strategy as solution of a system of partial integro-differential
+equations (PIDEs), a so called extended Hamilton-Jacobi-Bellman (HJB) system.
+We prove that the equilibrium is necessarily a solution of the extended HJB
+system. Under certain conditions we obtain an explicit solution to the extended
+HJB system and provide the optimal trading strategies in closed-form. A
+simulation shows that the previously found strategies yield payoffs whose
+expectations and variances are robust regarding the distribution of jump sizes
+of the stock. The same phenomenon is observed when the variance is correctly
+estimated, but erroneously ascribed to the diffusion components solely.
+Further, we show that differences in the insurance horizon and the time to
+maturity of a longevity asset do not add to the variance of the terminal
+wealth.
+","q-fin.PM math.OC math.PR","2019-08-16","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","3c9775ed29c4f392caf7ca491e405a5d","RISK","Birim bağlantılı hayat sözleşmesinde riskten korunma","claude"
+"2305.17261","Closing the Gap in High-Risk Pregnancy Care Using Machine Learning and
+  Human-AI Collaboration","  A high-risk pregnancy is a pregnancy complicated by factors that can
+adversely affect the outcomes of the mother or the infant. Health insurers use
+algorithms to identify members who would benefit from additional clinical
+support. This work presents the implementation of a real-world ML-based system
+to assist care managers in identifying pregnant patients at risk of
+complications. In this retrospective evaluation study, we developed a novel
+hybrid-ML classifier to predict whether patients are pregnant and trained a
+standard classifier using claims data from a health insurance company in the US
+to predict whether a patient will develop pregnancy complications. These models
+were developed in cooperation with the care management team and integrated into
+a user interface with explanations for the nurses. The proposed models
+outperformed commonly used claim codes for the identification of pregnant
+patients at the expense of a manageable false positive rate. Our risk
+complication classifier shows that we can accurately triage patients by risk of
+complication. Our approach and evaluation are guided by human-centric design.
+In user studies with the nurses, they preferred the proposed models over
+existing approaches.
+","cs.LG cs.HC","2024-04-23","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","799fbb404d89d3b63b71f5a429839f63","CIKAR","SINIRDA: sağlık sigortası verisiyle klinik risk tahmini","claude"
+"2110.13477","Simultaneous ruin probability for multivariate gaussian risk model","  Let $\textbf{Z}(t)=(Z_1(t) ,\ldots, Z_d(t))^\top , t \in \mathbb{R}$ where
+$Z_i(t), t\in \mathbb{R}$, $i=1,...,d$ are mutually independent centered
+Gaussian processes with continuous sample paths a.s. and stationary increments.
+For $\textbf{X}(t)= A \textbf{Z}(t),\ t\in\mathbb{R}$, where $A$ is a
+nonsingular $d\times d$ real-valued matrix, $\textbf{u},
+\textbf{c}\in\mathbb{R}^d$ and $T>0$ we derive tight bounds for \[
+\mathbb{P}\left\{\exists_{t\in [0,T]}: \cap_{i=1}^d \{ X_i(t)- c_i t >
+u_i\}\right\} \] and find exact asymptotics as $(u_1,...,u_d)^{\top}= (u
+a_1,..., ua_d)^\top$ and $u\to\infty$.
+","math.PR","2021-10-27","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","59e508ecc5c6abdafcbe96b55f1abc9d","RISK","Çok değişkenli iflas olasılığı","claude"
+"2609.12149","Comparative Statics of Information Acquisition and Risk Aversion","This paper studies how willingness to pay for information depends on risk aversion. We model a decision maker who faces background risk and can acquire information before choosing from a menu of assets. We show that the comparative statics depend on two factors. The first is whether available assets constitute an investment menu, whose payoffs are procyclical with background wealth, or an insurance menu, whose payoffs are countercyclical. The second factor is the tail geometry of background risk. We show that willingness to pay for information decreases with risk aversion for investment menus when the density of background risk is log-concave, and that it increases with risk aversion for insurance menus when background risk is downward-log-convex. The proofs compare the distributions of terminal wealth with and without information. They develop new aggregation arguments for state-dependent single-crossing comparisons. We also construct reversals under strictly log-convex tails for investment menus and super-exponential left tails for insurance menus.","econ.TH","2026-09-29","http://creativecommons.org/licenses/by-nc-nd/4.0/","a3b3357aea5b566deb3b14be49614b70","CIKAR","Bilgi değeri teorisi","claude"
+"1905.07157","Estimation of foreseeable and unforeseeable risks in motor insurance","  This project works with the risk model developed by Li et al. (2015) and
+quests modelling, estimating and pricing insurance for risks brought in by
+innovative technologies, or other emerging or latent risks. The model considers
+two different risk streams that arise together, however not clearly separated
+or observed. Specifically, we consider a risk surplus process where premia are
+adjusted according to past claim frequencies, like in a Bonus-Malus (BM)
+system, when we consider a classical or historical risk stream and an
+unforeseeable risk one. These are unknown risks which can be of high
+uncertainty that, when pricing insurance (ratemaking and experience rating),
+suggest a sensitive premium adjustment strategy. It is not clear for the
+actuary to observe which claim comes from one or the other stream. When
+modelling such risks it is crucial to estimate the behaviour of such claims,
+occurrence and their severity. Premium calculation must fairly reflect the
+nature of these two kinds of risk streams. We start proposing a model,
+separating claim counts and severities, then propose a premium calculation
+method, and finally a parameter estimation procedure. In the modelling we
+assume a Bayesian approach as used in credibility theory, a credibility
+approach for premium calculation and the use of the Expectation-Maximization
+(EM) algorithm in the estimation procedure.
+","math.ST math.PR stat.ME stat.TH","2019-05-20","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","7c604bb0b279c782d7f2dd98bb5fc94b","PRIM;HASAR","Motor sigortasında hasar modeli ve prim","claude"
+"2312.03843","Exposing Disparities in Flood Adaptation for Equitable Future
+  Interventions","  As governments race to implement new climate adaptation policies that prepare
+for more frequent flooding, they must seek policies that are effective for all
+communities and uphold climate justice. This requires evaluating policies not
+only on their overall effectiveness but also on whether their benefits are felt
+across all communities. We illustrate the importance of considering such
+disparities for flood adaptation using the FEMA National Flood Insurance
+Program Community Rating System and its dataset of $\sim$2.5 million flood
+insurance claims. We use ${\rm C{\scriptsize AUSAL}F{\scriptsize LOW}}$, a
+causal inference method based on deep generative models, to estimate the
+treatment effect of flood adaptation interventions based on a community's
+income, diversity, population, flood risk, educational attainment, and
+precipitation. We find that the program saves communities \$5,000--15,000 per
+household. However, these savings are not evenly spread across communities. For
+example, for low-income communities savings sharply decline as flood-risk
+increases in contrast to their high-income counterparts with all else equal.
+Even among low-income communities, there is a gap in savings between
+predominantly white and non-white communities: savings of predominantly white
+communities can be higher by more than \$6000 per household. As communities
+worldwide ramp up efforts to reduce losses inflicted by floods, simply
+prescribing a series flood adaptation measures is not enough. Programs must
+provide communities with the necessary technical and economic support to
+compensate for historical patterns of disenfranchisement, racism, and
+inequality. Future flood adaptation efforts should go beyond reducing losses
+overall and aim to close existing gaps to equitably support communities in the
+race for climate adaptation.
+","econ.GN cs.LG q-fin.EC stat.AP","2023-12-08","http://creativecommons.org/licenses/by/4.0/","be7333794c937b8b27e1a8fe444b877c","DIGER","Sel sigortası programının etki değerlendirmesi","claude"
+"1812.06157","A Claim Score for Dynamic Claim Counts Modeling","  We develop a claim score based on the Bonus-Malus approach proposed by [7].
+We compare the fit and predictive ability of this new model with various models
+for of panel count data. In particular, we study in more details a new dynamic
+model based on the Harvey-Fernand\`es (HF) approach, which gives different
+weight to the claims according to their date of occurrence. We show that the HF
+model has serious shortcomings that limit its use in practice. In contrast, the
+Bonus-Malus model does not have these defects. Instead, it has several
+interesting properties: interpretability, computational advantages and ease of
+use in practice. We believe that the flexibility of this new model means that
+it could be used in many other actuarial contexts. Based on a real database, we
+show that the proposed model generates the best fit and one of the best
+predictive capabilities among the other models tested.
+","stat.AP","2018-12-18","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","0b587808162e8649b30b5a5886b85a5a","PRIM;HASAR","Hasar sayısı skoru ve bonus-malus","claude"
+"2109.00314","Risk measures induced by efficient insurance contracts","  The Expected Shortfall (ES) is one of the most important regulatory risk
+measures in finance, insurance, and statistics, which has recently been
+characterized via sets of axioms from perspectives of portfolio risk management
+and statistics. Meanwhile, there is large literature on insurance design with
+ES as an objective or a constraint. A visible gap is to justify the special
+role of ES in insurance and actuarial science. To fill this gap, we study
+characterization of risk measures induced by efficient insurance contracts,
+i.e., those that are Pareto optimal for the insured and the insurer. One of our
+major results is that we characterize a mixture of the mean and ES as the risk
+measure of the insured and the insurer, when contracts with deductibles are
+efficient. Characterization results of other risk measures, including the mean
+and distortion risk measures, are also presented by linking them to different
+sets of contracts.
+","econ.TH","2021-09-09","http://creativecommons.org/licenses/by-nc-sa/4.0/","33556fc55419fe2c97fce15fadc5c8be","RISK","Verimli sigorta sözleşmelerinden risk ölçüleri","claude"
+"1605.02319","A necessary and sufficient condition for the subexponentiality of
+  product distribution","  Let X and Y be two independent and nonnegative random variables with
+corresponding distributions F and G. Denote by H the distribution of the
+product XY , called the product convolution of F and G. Cline and Samorodnitsky
+(1994) proposed sufficient conditions for H to be subexponential, given the
+subexponentiality of F. Relying on a related result of Tang (2008) on the
+long-tail of product convolution, we obtain a necessary and sufficient
+condition for the subexponentiality of H, given that of F. We also study the
+reverse problem and obtain sufficient conditions for the subexponentiality of F
+given that of H. Finally, we apply the obtained results to the asymptotic study
+of the ruin probability in a discrete-time insurance risk model with stochastic
+returns.
+","math.PR","2017-10-03","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","a0d58a2ceb0acdb00fb16f0eac1a0242","RISK","Sigorta risk modelinde iflas olasılığı","claude"
+"2001.01646","The Optimal Dynamic Reinsurance Strategies in Multidimensional Portfolio","  The present paper addresses the issue of choosing an optimal dynamic
+reinsurance policy, which is state-dependent, for an insurance company that
+operates under multiple insurance business lines. The optimal survival function
+is characterized as the unique nondecreasing viscosity solution of the
+associated Hamilton-Jacobi-Bellman equation (HJB) equation with limit one at
+infinity. The finite difference method (FDM) has been utilized for the
+numerical solution of the optimal survival function and optimal dynamic
+reinsurance strategies and the proof for the convergence of the numerical
+solution to the survival probability function is provided.
+","math.OC q-fin.PM","2020-01-07","http://creativecommons.org/publicdomain/zero/1.0/","43cf7116d61a0a38a900d157f8c91174","RISK","Optimal dinamik reasürans","claude"
+"2606.30650","Qualified Educational Capacity Planning under Heterogeneous Student Support Needs: A Synthetic Benchmark and Decision-Support Framework","Educational support services often face a qualified-capacity problem: staff time is scarce, qualifications decay, new support needs can appear before anyone is prepared for them, and training consumes the same hours needed by current students. We introduce a synthetic benchmark and decision-support framework for qualified educational capacity planning. The model is a stylized single-institution service system with heterogeneous support-demand categories, backlog-only dynamics, continuous preparation states with hard threshold qualification and decay, and capacity-consuming training. The benchmark includes seed-controlled scenarios for announced and surprise new support categories, staff absences, and demand surges; exact feasibility discipline; declared per-policy information sets; requalification and greenfield-qualification counters; access-dispersion metrics; replay checksums; and paired statistics. We compare service-only, reactive, static-insurance, water-filling, and rolling-horizon mixed-integer controllers, with an attribution chain separating service planning, qualification maintenance, and acquisition, plus a perfect-foresight reference. The central result is a regime map governed by whether a newly required qualification can be acquired within the controller's reaction reach. When it can, the closed-loop controller wins across the core and adversarial suites, with value concentrated in just-in-time qualification acquisition. When the training lag exceeds the horizon, lean static insurance wins structurally, and a reactive trainer that starts after onset can be worse than no training. Backlog perishability shifts this boundary without erasing either regime. EduCapacity Studio reproduces exported scenarios bit-for-bit. All evidence is stylized and synthetic; the framework makes no claims about real student outcomes, compliance, or individual placements.","cs.CY cs.AI","2026-07-01","http://creativecommons.org/licenses/by/4.0/","bdc767ca94de0b94e3a6f14ce1b397e4","CIKAR","Eğitim kapasitesi planlama","claude"
+"2311.02484","Probabilistic approach to risk processes with level-dependent premium
+  rate","  We study risk processes with level dependent premium rate. Assuming that the
+premium rate converges, as the risk reserve increases, to the critical value in
+the net-profit condition, we obtain upper and lower bounds for the ruin
+probability. In contrast to existing in the literature results, our approach is
+purely probabilistic and based on the analysis of Markov chains with
+asymptotically zero drift.
+","math.PR","2023-11-07","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","ab6381acb54d184897f8a77701b1c682","RISK","Prim oranı seviyeye bağlı iflas olasılığı","claude"
+"2602.02398","Counting models with excessive zeros ensuring stochastic monotonicity","Standard count models such as the Poisson and Negative Binomial models often fail to capture the large proportion of zero claims commonly observed in insurance data. To address such issue of excessive zeros, zero-inflated and hurdle models introduce additional parameters that explicitly account for excess zeros, thereby improving the joint representation of zero and positive claim outcomes. These models have further been extended with random effects to accommodate longitudinal dependence and unobserved heterogeneity. However, their consistency with fundamental probabilistic principles in insurance, particularly stochastic monotonicity, has not been formally examined. This paper provides a rigorous analysis showing that standard counting random-effect models for excessive zeros may violate this property, leading to inconsistencies in posterior credibility. We then propose new classes of counting random-effect models that both accommodate excessive zeros and ensure stochastic monotonicity, thereby providing fair and theoretically coherent credibility adjustments as claim histories evolve.","stat.AP","2026-02-03","http://creativecommons.org/licenses/by/4.0/","524f03be3b2e5628c8fca1b44be0fe95","PRIM;HASAR","Sıfır yığılmalı hasar sayısı ve kredibilite","claude"
+"2105.07524","Optimal Reinsurance and Investment under Common Shock Dependence Between
+  Financial and Actuarial Markets","  We study optimal proportional reinsurance and investment strategies for an
+insurance company which experiences both ordinary and catastrophic claims and
+wishes to maximize the expected exponential utility of its terminal wealth. We
+propose a model where the insurance framework is affected by environmental
+factors, and aggregate claims and stock prices are subject to common shocks,
+i.e. drastic events such as earthquakes, extreme weather conditions, or even
+pandemics, that have an immediate impact on the financial market and
+simultaneously induce insurance claims. Using the classical stochastic control
+approach based on the Hamilton-Jacobi-Bellman equation, we provide a
+verification result for the value function via classical solutions to two
+backward partial differential equations and characterize the optimal
+reinsurance and investment strategies. Finally, we make a comparison analysis
+to discuss the effect of common shock dependence.
+","q-fin.PM q-fin.MF","2021-05-18","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","6b35997512b395b8c2544fc0b7abc625","RISK","Optimal reasürans ve yatırım","claude"
+"0806.4125","Ruin models with investment income","  This survey treats the problem of ruin in a risk model when assets earn
+investment income. In addition to a general presentation of the problem, topics
+covered are a presentation of the relevant integro-differential equations,
+exact and numerical solutions, asymptotic results, bounds on the ruin
+probability and also the possibility of minimizing the ruin probability by
+investment and possibly reinsurance control. The main emphasis is on continuous
+time models, but discrete time models are also covered. A fairly extensive list
+of references is provided, particularly of papers published after 1998. For
+more references to papers published before that, the reader can consult [47].
+","q-fin.RM math.PR","2008-12-18","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","b3371b2b78355e6e15c281c9df1e82fe","RISK","İflas modelleri derlemesi","claude"
+"1802.07009","Analytical Validation Formulas for Best Estimate Calculation in
+  Traditional Life Insurance","  Within the context of traditional life insurance, a model-independent
+relationship about how the market value of assets is attributed to the best
+estimate, the value of in-force business and tax is established. This
+relationship holds true for any portfolio under run-off assumptions and can be
+used for the validation of models set up for Solvency~II best estimate
+calculation. Furthermore, we derive a lower bound for the value of future
+discretionary benefits. This lower bound formula is applied to publicly
+available insurance data to show how it can be used for practical validation
+purposes.
+","q-fin.RM","2019-11-14","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","c1eaf5db0845bc4b56ddb09b6e26c5bc","REZERV","Solvency II en iyi tahmin doğrulaması","claude"
+"1912.04281","Willingness to Pay for Community-Based Health Insurance among Rural
+  Households of Southwest Ethiopia","  Use of healthcare services is inadequate in Ethiopia in spite of the high
+burden of diseases. User-fee charges are the most important factor for this
+deficiency in healthcare utilization. Hence, the country is introducing
+community based and social health insurances since 2010 to tackle such
+problems. This study was conducted cross-sectionally, in March 2013, to assess
+willingness of rural households to pay for community-based health insurance in
+Debub Bench district of Southwest Ethiopia. Two-stage sampling technique was
+used to select 845 households. Selected households were contacted using simple
+random sampling technique. Double bounded dichotomous choice method was used to
+illicit the willingness to pay. Data were analyzed with STATA 11. Krinsky and
+Rob method was used to calculate the mean/median with 95% CI willingness to pay
+after the predictors have been estimated using Seemingly Unrelated Bivariate
+Probit Regression. Eight hundred and eight (95.6%) of the sampled households
+were interviewed. Among them 629(77.8%) households were willing to join the
+proposed CBHI scheme. About 54% of the households in the district were willing
+to pay either the initial or second bids presented. On average, these
+households were willingness to pay was 162.61 Birr per household (8.9 US$)
+annually. If the community based health insurance is rolled out in the
+district, about half of households will contribute 163 Birr (8.9 US$) annually.
+If the premium exceeds the amount specified, majority of the households would
+not join the scheme. Key words: community based health insurance, willingness
+to pay, contingent valuation method, double bounded dichotomous choice, Krinsky
+and Robb, rural households, Ethiopia.
+","econ.GN q-fin.EC","2019-12-11","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","41f8399bbe897b6e6d1182d7a312ac72","DIGER","Sağlık sigortası için ödeme istekliliği","claude"
+"1710.01845","Exponential convergence rate of ruin probabilities for level-dependent
+  L\'evy-driven risk processes","  We explicitly find the rate of exponential long-term convergence for the ruin
+probability in a level-dependent L\'evy-driven risk model, as time goes to
+infinity. Siegmund duality allows to reduce the pro blem to long-term
+convergence of a reflected jump-diffusion to its stationary distribution, which
+is handled via Lyapunov functions.
+","math.PR","2018-07-02","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","8a52cdebebb25df63c50bb18a49c9f0b","RISK","İflas olasılığının yakınsama hızı","claude"
+"0811.4039","Hedging of Defaultable Contingent Claims using BSDE with uncertain time
+  horizon","  This article focuses on the mathematical problem of existence and uniqueness
+of BSDE with a random terminal time which is a general random variable but not
+a stopping time, as it has been usually the case in the previous literature of
+BSDE with random terminal time. The main motivation of this work is a financial
+or actuarial problem of hedging of defaultable contingent claims or life
+insurance contracts, for which the terminal time is a default time or a death
+time, which are not stopping times. We have to use progressive enlargement of
+the Brownian filtration, and to solve the obtained BSDE under this enlarged
+filtration. This work gives a solution to the mathematical problem and proves
+the existence and uniqueness of solutions of such BSDE under certain general
+conditions. This approach is applied to the financial problem of hedging of
+defaultable contingent claims, and an expression of the hedging strategy is
+given for a defaultable contingent claim or a life insurance contract.
+","q-fin.CP math.PR q-fin.PR","2011-05-20","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","886c98840e0de6ca3a92a8c26f1fd0d2","RISK","SINIRDA: hayat sözleşmesinde riskten korunma, ağırlık matematikte","claude"
+"1405.6370","Two parallel insurance lines with simultaneous arrivals and risks
+  correlated with inter-arrival times","  We investigate an insurance risk model that consists of two reserves which
+receive income at fixed rates. Claims are being requested at random epochs from
+each reserve and the interclaim times are generally distributed. The two
+reserves are coupled in the sense that at a claim arrival epoch, claims are
+being requested from both reserves and the amounts requested are correlated. In
+addition, the claim amounts are correlated with the time elapsed since the
+previous claim arrival. We focus on the probability that this bivariate reserve
+process survives indefinitely. The infinite- horizon survival problem is shown
+to be related to the problem of determining the equilibrium distribution of a
+random walk with vector-valued increments with reflecting boundary. This
+reflected random walk is actually the waiting time process in a queueing system
+dual to the bivariate ruin process. Under assumptions on the arrival process
+and the claim amounts, and using Wiener-Hopf factor- ization with one
+parameter, we explicitly determine the Laplace-Stieltjes transform of the
+survival function, c.q., the two-dimensional equilibrium waiting time
+distribution. Finally, the bivariate transforms are evaluated for some
+examples, including for proportional reinsurance, and the bivariate ruin
+functions are numerically calculated using an efficient inversion scheme.
+","math.PR","2015-08-05","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","6869ca2435c496b4ffc2a9642e98c64c","RISK","İki sigorta kolunda hayatta kalma olasılığı","claude"
+"2512.03267","Orlicz-Lorentz premia and distortion Haezendonck-Goovaerts risk measures","In financial and actuarial research, distortion and Haezendonck-Goovaerts risk measures are attractive due to their strong properties. They have so far been treated separately. In this paper, following a suggestion by Goovaerts, Linders, Van Weert, and Tank, we introduce and study a new class of risk measure that encompasses the distortion and Haezendonck-Goovaerts risk measures, aptly called the distortion Haezendonck-Goovaerts risk measures. They will be defined on a larger space than the space of bounded risks. We provide situations where these new risk measures are coherent, and explore their risk theoretic properties.","q-fin.RM math.PR","2026-06-02","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","bf6eeebc1d9c5c402e6b11ea66c9be3d","RISK","Yeni risk ölçüsü sınıfı","claude"
+"1402.2093","Non-homogeneous time convolutions, renewal processes and age dependent
+  mean number of motorcar accidents","  Non-homogeneous renewal processes are not yet well established. One of the
+tools necessary for studying these processes is the non-homogeneous time
+convolution. Renewal theory has great relevance in general in economics and in
+particular in actuarial science, however most actuarial problems are connected
+with the age of the insured person. The introduction of non-homogeneity in the
+renewal processes brings actuarial applications closer to the real world. This
+paper will define the non-homogeneous time convolutions and try to give order
+to the non-homogeneous renewal processes. The numerical aspects of these
+processes are dealt with and, finally, a real data application to an aspect of
+motorcar insurance is proposed.
+","math.PR","2014-02-11","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","686cdaaa7cdfe5be5db9dea168e3a64f","HASAR","Yaşa bağlı ortalama kaza sayısı","claude"
+"2007.03330","Optimal Witnessing of Healthcare IoT Data Using Blockchain Logging
+  Contract","  Verification of data generated by wearable sensors is increasingly becoming
+of concern to health service providers and insurance companies. There is a need
+for a verification framework that various authorities can request a
+verification service for the local network data of a target IoT device. In this
+paper, we leverage blockchain as a distributed platform to realize an on-demand
+verification scheme. This allows authorities to automatically transact with
+connected devices for witnessing services. A public request is made for witness
+statements on the data of a target IoT that is transmitted on its local
+network, and subsequently, devices (in close vicinity of the target IoT) offer
+witnessing service.
+  Our contributions are threefold: (1) We develop a system architecture based
+on blockchain and smart contract that enables authorities to dynamically avail
+a verification service for data of a subject device from a distributed set of
+witnesses which are willing to provide (in a privacy-preserving manner) their
+local wireless measurement in exchange of monetary return; (2) We then develop
+a method to optimally select witnesses in such a way that the verification
+error is minimized subject to monetary cost constraints; (3) Lastly, we
+evaluate the efficacy of our scheme using real Wi-Fi session traces collected
+from a five-storeyed building with more than thirty access points,
+representative of a hospital. According to the current pricing schedule of the
+Ethereum public blockchain, our scheme enables healthcare authorities to verify
+data transmitted from a typical wearable device with the verification error of
+the order 0.01% at cost of less than two dollars for one-hour witnessing
+service.
+","cs.CR","2023-01-18","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","8b1139a39bba68768b17f857f9ef33d3","CIKAR","IoT veri doğrulama; sigortacı yalnızca anılıyor","claude"
+"2606.04715","How the interpolation of life tables affects the decomposition of life insurance surplus","The surplus of a life insurance policy depends on both systematic changes in mortality risk and financial changes. We propose to decompose the surplus by the axiomatically justified IASU decomposition, which is a continuous time version of the Shapley value. However, life tables are not updated continuously, but rather, only once per year. In this yearly update cycle of the life tables, we apply different interpolation methods to perform the IASU decomposition and analyze the effects of these methods on the surplus decomposition. Our results show that Lee-Carter and linear interpolation yield almost identical decompositions, whereas constant approximations results in substantially different decompositions. As a consequence, reporting standards and regulators should clarify how to interpolate mortality risks.","q-fin.ST","2026-06-04","http://creativecommons.org/licenses/by/4.0/","ba6c7f5925ec9e93f248db7a3ed7b93b","MORTALITE","SINIRDA: yaşam tablosu interpolasyonu ve hayat sigortası fazlası","claude"
+"2505.08227","Online differentially private inference in stochastic gradient descent","We propose a general privacy-preserving optimization-based framework for real-time environments without requiring trusted data curators. In particular, we introduce a noisy stochastic gradient descent algorithm for online statistical inference with streaming data under local differential privacy constraints. Unlike existing methods that either disregard privacy protection or require full access to the entire dataset, our proposed algorithm provides rigorous local privacy guarantees for individual-level data. It operates as a one-pass algorithm without re-accessing the historical data, thereby significantly reducing both time and space complexity. We also introduce online private statistical inference by conducting two construction procedures of valid private confidence intervals. We formally establish the convergence rates for the proposed estimators and present a functional central limit theorem to show the averaged solution path of these estimators weakly converges to a rescaled Brownian motion, providing a theoretical foundation for our online inference tool. Numerical simulation experiments demonstrate the finite-sample performance of our proposed procedure, underscoring its efficacy and reliability. Furthermore, we illustrate our method with an analysis of two datasets: the ride-sharing data and the US insurance data, showcasing its practical utility.","stat.ME","2025-06-11","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","acce3af7af9bf5c507de9780a12d10eb","CIKAR","Gizlilik korumalı çıkarım; sigorta yalnızca veri örneği","claude"
+"1904.04609","A new perspective from a Dirichlet model for forecasting outstanding
+  liabilities of nonlife insurers","  Forecasting the outstanding claim liabilities to set adequate reserves is
+critical for a nonlife insurer's solvency. Chain-Ladder and
+Bornhuetter-Ferguson are two prominent actuarial approaches used for this task.
+The selection between the two approaches is often ad hoc due to different
+underlying assumptions. We introduce a Dirichlet model that provides a common
+statistical framework for the two approaches, with some appealing properties.
+Depending on the type of information available, the model inference naturally
+leads to either Chain-Ladder or Bornhuetter-Ferguson prediction. Using claims
+data on Worker's compensation insurance from several US insurers, we discuss
+both frequentist and Bayesian inference.
+","stat.AP","2020-06-05","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","d83a2080f6c440eeb081d9eb583d6941","REZERV","Muallak hasar yükümlülüğü tahmini","claude"
+"2409.17304","Democratizing Signal Processing and Machine Learning: Math Learning
+  Equity for Elementary and Middle School Students","  Signal Processing (SP) and Machine Learning (ML) rely on good math and coding
+knowledge, in particular, linear algebra, probability, trigonometry, and
+complex numbers. A good grasp of these relies on scalar algebra learned in
+middle school. The ability to understand and use scalar algebra well, in turn,
+relies on a good foundation in basic arithmetic. Because of various systemic
+barriers, many students are not able to build a strong foundation in arithmetic
+in elementary school. This leads them to struggle with algebra and everything
+after that. Since math learning is cumulative, the gap between those without a
+strong early foundation and everyone else keeps increasing over the school
+years and becomes difficult to fill in college. In this article we discuss how
+SP faculty, students, and professionals can play an important role in starting,
+and participating in, university-run, or other, out-of-school math support
+programs to supplement students' learning. Two example programs run by the
+authors, CyMath at Iowa State and Algebra by 7th Grade (Ab7G) at Purdue, and
+one run by the Actuarial Foundation, are described. We conclude with providing
+some simple zero-cost suggestions for public schools that, if adopted, could
+benefit a much larger number of students than what out-of-school programs can
+reach.
+","math.HO cs.CY cs.LG","2025-03-10","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","24864d1c9bb1e4026d2e7fbe40156050","CIKAR","Matematik eğitimi","claude"
+"1003.2930","Utility Maximization of an Indivisible Market with Transaction Costs","  This work takes up the challenges of utility maximization problem when the
+market is indivisible and the transaction costs are included. First there is a
+so-called solvency region given by the minimum margin requirement in the
+problem formulation. Then the associated utility maximization is formulated as
+an optimal switching problem. The diffusion turns out to be degenerate and the
+boundary of domain is an unbounded set. One no longer has the continuity of the
+value function without posing further conditions due to the degeneracy and the
+dependence of the random terminal time on the initial data. This paper provides
+sufficient conditions under which the continuity of the value function is
+obtained. The essence of our approach is to find a sequence of continuous
+functions locally uniformly converging to the desired value function. Thanks to
+continuity, the value function can be characterized by using the notion of
+viscosity solution of certain quasi-variational inequality.
+","q-fin.PM","2010-03-16","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","9b90f1641b581ce1b2b851244fa14110","CIKAR","Fayda maksimizasyonu; solvency region finans terimi","claude"
+"2506.10528","SLICK: Selective Localization and Instance Calibration for Knowledge-Enhanced Car Damage Segmentation in Automotive Insurance","We present SLICK, a novel framework for precise and robust car damage segmentation that leverages structural priors and domain knowledge to tackle real-world automotive inspection challenges. SLICK introduces five key components: (1) Selective Part Segmentation using a high-resolution semantic backbone guided by structural priors to achieve surgical accuracy in segmenting vehicle parts even under occlusion, deformation, or paint loss; (2) Localization-Aware Attention blocks that dynamically focus on damaged regions, enhancing fine-grained damage detection in cluttered and complex street scenes; (3) an Instance-Sensitive Refinement head that leverages panoptic cues and shape priors to disentangle overlapping or adjacent parts, enabling precise boundary alignment; (4) Cross-Channel Calibration through multi-scale channel attention that amplifies subtle damage signals such as scratches and dents while suppressing noise like reflections and decals; and (5) a Knowledge Fusion Module that integrates synthetic crash data, part geometry, and real-world insurance datasets to improve generalization and handle rare cases effectively. Experiments on large-scale automotive datasets demonstrate SLICK's superior segmentation performance, robustness, and practical applicability for insurance and automotive inspection workflows.","cs.CV","2025-06-13","http://creativecommons.org/licenses/by-nc-nd/4.0/","210c130c8dd1b641cf44221d86fc08bd","DIGER","Oto sigortası için hasarlı araç görüntü bölütleme","claude"
+"1206.4283","Pricing of insurance policies against cloud storage price rises","  When a company migrates to cloud storage, the way back is neither easy nor
+cheap. The company is then locked up in the storage contract and exposed to
+upward market prices, which reduce the company's profit and may even bring it
+below zero. We propose a protection means based on an insurance contract, by
+which the cloud purchaser is indemnified when the current storage price exceeds
+a pre-defined threshold. By applying the financial options theory, we provide a
+formula for the insurance price (the premium). By using historical data on
+market prices for disks, we apply the formula in realistic scenarios. We show
+that the premium grows nearly quadratically with the length of the coverage
+period as long as this is below one year, but grows more slowly, though faster
+than linearly, over longer coverage periods.
+","cs.OH","2012-06-20","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","6959596b4384ecc2ee5728e7027d1b4f","PRIM","Bulut depolama fiyat artışına karşı sigortanın primi","claude"
+"2610.24679","Nesting or resolution? Facility proxies for variance estimation versus confounding adjustment in claims data without facility identifiers","In claims databases, facility identifiers are often removed during de-identification, leaving only coarse attributes such as bed size. Yet facility information is needed for variance estimation, confounding adjustment and assessment of treatment availability. We examined whether accreditation-gated billing items can build strata standing for hospitals, and how to construct a facility proxy for each use. In 1,730,736 adults undergoing surgery (Medical Data Vision database, Japan, 2019-2023), we built marker-pattern strata from 66 accreditation-gated receipt codes, assumed to be observed with imperfect sensitivity and near-perfect specificity, and evaluated them, alongside supplied-attribute cells, against a true facility identifier in an insurer-based database (DeSC Healthcare) and in simulation. The variance explained by the strata fell as variables became more patient- than hospital-determined ($R^2$ 0.921 for an accreditation item, 0.036 for sex). For variance estimation, the supplied-attribute cells, which can merge but never split hospitals, kept the type I error rate at 4.8% with a wild cluster bootstrap, against 5.4% for the true identifier and 39% when clustering was ignored; every finer marker-based grouping did worse. For adjustment, with accreditation for a withheld code as the confounder, the marker pattern removed 51% of the confounding, against 8% for the cells. For treatment availability, 49% of patients were in groups mixing accredited and non-accredited hospitals under the marker pattern, against 98% under the cells. No single facility proxy serves every purpose: nesting governs variance estimation, and resolution governs adjustment and assessment of treatment availability. Without a facility identifier, the supplied-attribute cells can carry the standard errors, and marker-pattern strata are worth considering for the other two uses.","stat.ME stat.AP","2026-11-05","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","b5b8c3693c779853a4532a82ea33f25d","CIKAR","Sağlık araştırması; claims verisi yalnızca kaynak","claude"
+"2607.21612","Procedural Knowledge Is Not Low-Rank: Why LoRA Fails to Internalize Multi-Step Procedures","Parameter-efficient fine-tuning methods like LoRA have become the default for adapting large language models, succeeding across instruction following, style transfer, and factual adaptation. We show that for procedural knowledge--the ability to follow multi-step procedures with conditional branching through to terminal states--LoRA fails to match full fine-tuning at the ranks where it retains its efficiency advantage. In a systematic ablation (r = 16--128) on a procedural travel booking task (14 nodes), all LoRA configurations fail uniformly (task success <= 2.54 vs. 4.11 for full fine-tuning, all p < 0.001), with scores decreasing at higher ranks--despite maintaining 95--99% conversation completion rates. Cross-domain replication on Zoom support (14 nodes) and insurance claims (55 nodes) at 8B confirms the failure generalizes: LoRA underperforms full fine-tuning by 0.8--2.2 points on average at both r = 32 and r = 128, with the largest gap on the most complex procedure. Quadrupling rank from 32 to 128 provides marginal improvement but does not close the gap. SVD analysis of the weight changes produced by full fine-tuning explains why: across three domains at both 3B and 8B, the mean effective rank of the update ranges from 761 to 1,026, and rank 128 captures only 43--51% of the squared Frobenius norm. Together, these findings establish that for procedural tasks LoRA falls well short of full fine-tuning--a fundamental limitation for agentic applications.","cs.AI cs.LG","2026-07-27","http://creativecommons.org/licenses/by/4.0/","fea2d6060690df7d7c1372201213cdd9","CIKAR","LoRA çalışması; insurance claims yalnızca test alanı","claude"
+"1805.07301","Enhanced Pricing and Management of Bundled Insurance Risks with
+  Dependence-aware Prediction using Pair Copula Construction","  We propose a dependence-aware predictive modeling framework for multivariate
+risks stemmed from an insurance contract with bundling features - an important
+type of policy increasingly offered by major insurance companies. The bundling
+feature naturally leads to longitudinal measurements of multiple insurance
+risks, and correct pricing and management of such risks is of fundamental
+interest to financial stability of the macroeconomy. We build a novel
+predictive model that fully captures the dependence among the multivariate
+repeated risk measurements. Specifically, the longitudinal measurement of each
+individual risk is first modeled using pair copula construction with a D-vine
+structure, and the multiple D-vines are then integrated by a flexible copula.
+The proposed model provides a unified modeling framework for multivariate
+longitudinal data that can accommodate different scales of measurements,
+including continuous, discrete, and mixed observations, and thus can be
+potentially useful for various economic studies. A computationally efficient
+sequential method is proposed for model estimation and inference, and its
+performance is investigated both theoretically and via simulation studies. In
+the application, we examine multivariate bundled risks in multi-peril property
+insurance using proprietary data from a commercial property insurance provider.
+The proposed model is found to provide improved decision making for several key
+insurance operations. For underwriting, we show that the experience rate priced
+by the proposed model leads to a 9% lift in the insurer's net revenue. For
+reinsurance, we show that the insurer underestimates the risk of the retained
+insurance portfolio by 10% when ignoring the dependence among bundled insurance
+risks.
+","stat.ME","2023-10-17","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","2eb001556878628660e614fb9ebda832","PRIM;RISK","Paket sigorta risklerinin fiyatlanması ve yönetimi","claude"
+"2308.09783","Discretionary Extensions to Unemployment-Insurance Compensation and Some
+  Potential Costs for a McCall Worker","  Unemployment insurance provides temporary cash benefits to eligible
+unemployed workers. Benefits are sometimes extended by discretion during
+economic slumps. In a model that features temporary benefits and sequential job
+opportunities, a worker's reservation wages are studied when policymakers can
+make discretionary extensions to benefits. A worker's optimal labor-supply
+choice is characterized by a sequence of reservation wages that increases with
+weeks of remaining benefits. The possibility of an extension raises the entire
+sequence of reservation wages, meaning a worker is more selective when
+accepting job offers throughout their spell of unemployment. The welfare
+consequences of misperceiving the probability and length of an extension are
+investigated. Properties of the model can help policymakers interpret data on
+reservation wages, which may be important if extended benefits are used more
+often in response to economic slumps, virus pandemics, extreme heat, and
+natural disasters.
+","econ.GN q-fin.EC","2023-12-22","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","8a1d0d7995e2a2bed523a6dd4137392d","DIGER","SINIRDA: işsizlik sigortası, çalışma iktisadı","claude"
+"2609.25026","Local Expected Utility in Infinite Dimensions: Representation, Identification, and Testing","This paper provides axiomatic, identification, and falsifiability foundations for local expected utility on a separable real Hilbert space. Primitive economic acts---including income, consumption, investment, insurance-loss, or experimental-stimulus paths---are represented by square-summable loadings on orthogonal state features. A necessary-and-sufficient theorem characterizes when preferences admit a continuous linear projected-local representation and establishes uniqueness after scale and improvement-cone orientation are normalized. Under a known stochastic-choice link, the preference coefficient sequence is point identified from repeated binary choices whenever the design information operator is injective on the closed span of observed act differences. These representation and identification results depend only on Hilbert geometry rather than a Gaussian reference measure. Extension of a nonlinear distribution preference to an ambient Wiener space is proved separately under an explicit Lipschitz condition. Specializing to an abstract Wiener triple introduces a Banach space of paths, a Cameron--Martin Hilbert subspace, and a Gaussian benchmark measure whose raw Wiener-integral weights can be negative. For finite projected choice comparisons, admissible decision weights are constructed via positive-part normalization, clarifying the relationship to subjective expected utility, state-dependent utility, rank-dependent utility, and cumulative prospect theory. Conditional on an elicited local utility scale, decision weights are recovered from choice data and falsified if they violate payoff monotonicity. A Luce-choice Monte Carlo study with 4,000 estimations and 66.8 million simulated menus demonstrates near-nominal coverage, declining recovery error, and zero monotonicity violations after admissible normalization.approximations.","econ.TH math.FA","2026-11-30","http://creativecommons.org/licenses/by/4.0/","b76354965d432760b2116c58abd726d7","CIKAR","Karar teorisi","claude"
+"2502.12277","Healthcare cost prediction for heterogeneous patient profiles using deep
+  learning models with administrative claims data","  Problem: How can we design patient cost prediction models that effectively
+address the challenges of heterogeneity in administrative claims (AC) data to
+ensure accurate, fair, and generalizable predictions, especially for high-need
+(HN) patients with complex chronic conditions?
+  Relevance: Accurate and equitable patient cost predictions are vital for
+developing health management policies and optimizing resource allocation, which
+can lead to significant cost savings for healthcare payers, including
+government agencies and private insurers. Addressing disparities in prediction
+outcomes for HN patients ensures better economic and clinical decision-making,
+benefiting both patients and payers.
+  Methodology: This study is grounded in socio-technical considerations that
+emphasize the interplay between technical systems (e.g., deep learning models)
+and humanistic outcomes (e.g., fairness in healthcare decisions). It
+incorporates representation learning and entropy measurement to address
+heterogeneity and complexity in data and patient profiles, particularly for HN
+patients. We propose a channel-wise deep learning framework that mitigates data
+heterogeneity by segmenting AC data into separate channels based on types of
+codes (e.g., diagnosis, procedures) and costs. This approach is paired with a
+flexible evaluation design that uses multi-channel entropy measurement to
+assess patient heterogeneity.
+  Results: The proposed channel-wise models reduce prediction errors by 23%
+compared to single-channel models, leading to 16.4% and 19.3% reductions in
+overpayments and underpayments, respectively. Notably, the reduction in
+prediction bias is significantly higher for HN patients, demonstrating
+effectiveness in handling heterogeneity and complexity in data and patient
+profiles. This demonstrates the potential for applying channel-wise modeling to
+domains with similar heterogeneity challenges.
+","cs.LG cs.CY","2025-02-19","http://creativecommons.org/licenses/by/4.0/","fe85089f4f494b9a8253d1fc67cc8d96","HASAR","Sağlık sigortası talep verisiyle maliyet tahmini","claude"
+"2612.10511","Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?","As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields deeply unsaturated evaluations. We introduce Finance Last Exam, a benchmark of 28 long-horizon tasks (1,346 atomic checks, including 89 hard red-line gates) across five verticals -- PE & Fundamental Research (7), Investment Banking (3), Asset Management & Risk (6), Strategy Consulting & Commercial Due Diligence (6), and Insurance & Actuarial (6) -- spanning seven global and China markets. Co-created via value-chain decomposition and ~40 Task-World-Rubric interviews with senior practitioners from leading buy-side mega-funds, bulge-bracket banks, top-tier strategy consultancies, asset managers, and global insurers, each task pairs a terse Brief dispatch with a Detailed playbook over realistic offline data rooms (1-587 files), tagging checks across five capability dimensions and Mechanical vs. Judgment mode. Across eight frontier models graded by a blind three-family sandbox jury (< 0.5 pp net bias; zero false kills across 3 gold packages / 14 gates), hard gates cut Brief scores by 19.8-24.8 points (49.8 to 27.6; 0/8 >= 40/100), Detailed playbooks add +12.2 to +23.8 points, and full 28-task attribution exposes a +10.5 pp Brief scissors gap separating Mechanical (59.3%) from Judgment (48.8%) execution. We welcome contributions and collaboration from financial practitioners to expand the benchmark to additional verticals and core workflows; project overview and live leaderboard: https://financelastexam.ai/.","cs.AI","2026-12-08","http://creativecommons.org/licenses/by-nc-sa/4.0/","b480a4e8f0b4696f946a46c39bb379aa","CIKAR","Finans ajanı testi; sigorta görevleri beşte bir alan","claude"
+"1811.04223","A framework for simulating systemic risk and its application to the
+  South African banking sector","  We present a network-based framework for simulating systemic risk that
+considers shock propagation in banking systems. In particular, the framework
+allows the modeller to reflect a top-down framework where a shock to one bank
+in the system affects the solvency and liquidity position of other banks,
+through systemic market risks and consequential liquidity strains. We
+illustrate the framework with an application using South African bank balance
+sheet data. Spikes in simulated assessments of systemic risk agree closely with
+spikes in documented subjective assessments of this risk. This indicates that
+network models can be useful for monitoring systemic risk levels. The model
+results are sensitive to liquidity risk and market sentiment and therefore the
+related parameters are important considerations when using a network approach
+to systemic risk modelling.
+","q-fin.RM","2018-11-13","http://creativecommons.org/licenses/by/4.0/","7ceea51b71f6a8d226e79d4b3eff200e","CIKAR","Bankacılık sistemik riski","claude"
+"2409.12896","Marked Cox Models for IBNR Claims Count: Continuous and Discretized Approaches with Dirichlet-Driven Reporting Delays","Accurate loss reserving is crucial in Property and Casualty (P&C) insurance for financial stability, regulatory compliance, and effective risk management. We propose a novel micro-level Cox model based on hidden Markov models (HMMs). Initially formulated as a continuous-time model, it addresses the complexity of incorporating temporal dependencies and policyholder risk attributes. However, the continuous-time model faces significant challenges in maximizing the likelihood and fitting right-truncated reporting delays. To overcome these issues, we introduce two discrete-time versions: one incorporating unsystematic randomness in reporting delays through a Dirichlet distribution and one without.
+  We provide the EM algorithm for parameter estimation for all three models and apply them to an auto-insurance dataset to estimate IBNR claim counts. Our results show that while all models perform well, the discrete-time versions demonstrate superior performance by jointly modeling delay and frequency, with the Dirichlet-based model capturing additional variability in reporting delays. This approach enhances the accuracy and reliability of IBNR reserving, offering a flexible framework adaptable to different levels of granularity within an insurance portfolio.","stat.AP","2026-01-14","http://creativecommons.org/licenses/by-nc-nd/4.0/","8ec8e87714b2135e63bedd0a9ff117f8","REZERV","IBNR hasar sayısı","claude"
+"1403.0065","Likelihood based inference for high-dimensional extreme value
+  distributions","  Multivariate extreme value statistical analysis is concerned with
+observations on several variables which are thought to possess some degree of
+tail-dependence. In areas such as the modeling of financial and insurance
+risks, or as the modeling of spatial variables, extreme value models in high
+dimensions (up to fifty or more) with their statistical inference procedures
+are needed. In this paper, we consider max-stable models for which the spectral
+random vectors have absolutely continuous distributions. For random samples
+with max-stable distributions we provide quasi-explicit analytical expressions
+of the full likelihoods. When the full likelihood becomes numerically
+intractable because of a too large dimension, it is however necessary to split
+the components into subgroups and to consider a composite likelihood approach.
+For random samples in the max-domain of attraction of a max-stable
+distribution, two approaches that use simpler likelihoods are possible: (i) a
+threshold approach that is combined with a censoring scheme, (ii) a block
+maxima approach that exploits the information on the occurrence times of the
+componentwise maxima. The asymptotic properties of the estimators are given and
+the utility of the methods is examined via simulation. The estimators are also
+compared with those derived from the pairwise composite likelihood method which
+has been previously proposed in the spatial extreme value literature.
+","stat.AP","2014-12-31","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","2675bd35943bdaef203b5b9ca706413f","CIKAR","Uç değer yöntemi; sigorta yalnızca örnek alan","claude"
+"2307.07047","Does Collaborative Human-LM Dialogue Generation Help Information
+  Extraction from Human Dialogues?","  The capabilities of pretrained language models have opened opportunities to
+explore new application areas, but applications involving human-human
+interaction are limited by the fact that most data is protected from public
+release for privacy reasons. Problem-solving human dialogues in real
+applications can be much more complex than existing Wizard-of-Oz collections,
+preventing successful domain transfer. To support information extraction (IE)
+for a private call center dataset, we introduce a human-in-the-loop dialogue
+generation framework capable of synthesizing realistic dialogues. In IE
+experiments with auto insurance call center dialogues, we observe 25\% relative
+improvement in $F_1$ after augmenting a small set of real human conversations
+with synthetic data. We release code and our synthetic dataset to illustrate
+the complexity of real-world call center conversations and encourage
+development of complex dialogue datasets that are more representative of
+natural data.
+","cs.CL","2024-02-21","http://creativecommons.org/licenses/by/4.0/","46032ef1c6d900abd0e5412c0fb4f7ba","DIGER","Oto sigortası çağrı merkezinden bilgi çıkarımı","claude"
+"1911.11652","Assessing Supply Chain Cyber Risks","  Risk assessment is a major challenge for supply chain managers, as it
+potentially affects business factors such as service costs, supplier
+competition and customer expectations. The increasing interconnectivity between
+organisations has put into focus methods for supply chain cyber risk
+management. We introduce a general approach to support such activity taking
+into account various techniques of attacking an organisation and its suppliers,
+as well as the impacts of such attacks. Since data is lacking in many respects,
+we use structured expert judgment methods to facilitate its implementation. We
+couple a family of forecasting models to enrich risk monitoring. The approach
+may be used to set up risk alarms, negotiate service level agreements, rank
+suppliers and identify insurance needs, among other management possibilities.
+","stat.ML cs.LG","2019-11-27","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","485495e4038217696fbfd6a2d253dc81","CIKAR","Tedarik zinciri siber riski","claude"
+"2006.06151","On a Multi-Year Microlevel Collective Risk Model","  For a typical insurance portfolio, the claims process for a short period,
+typically one year, is characterized by observing frequency of claims together
+with the associated claims severities. The collective risk model describes this
+portfolio as a random sum of the aggregation of the claim amounts. In the
+classical framework, for simplicity, the claim frequency and claim severities
+are assumed to be mutually independent. However, there is a growing interest in
+relaxing this independence assumption which is more realistic and useful for
+the practical insurance ratemaking. While the common thread has been capturing
+the dependence between frequency and aggregate severity within a single period,
+the work of Oh et al. (2020a) provides an interesting extension to the addition
+of capturing dependence among individual severities. In this paper, we extend
+these works within a framework where we have a portfolio of microlevel
+frequencies and severities for multiple years. This allows us to develop a
+factor copula model framework that captures various types of dependence between
+claim frequencies and claim severities over multiple years. It is therefore a
+clear extension of earlier works on one-year dependent frequency-severity
+models and on random effects model for capturing serial dependence of claims.
+We focus on the results using a family of elliptical copulas to model the
+dependence. The paper further describes how to calibrate the proposed model
+using illustrative claims data arising from a Singapore insurance company. The
+estimated results provide strong evidence of all forms of dependencies captured
+by our model.
+","stat.AP","2020-06-12","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","da258277fe6a2e22b053214ed6296d04","PRIM;HASAR","Sıklık-şiddet bağımlılığı ve tarife","claude"
+"2101.06690","A Two-Population Mortality Model to Assess Longevity Basis Risk","  Index-based hedging solutions are used to transfer the longevity risk to the
+capital markets. However, mismatches between the liability of the hedger and
+the hedging instrument cause longevity basis risk. Therefore, an appropriate
+two-population model to measure and assess the longevity basis risk is
+required. In this paper, we aim to construct a two-population mortality model
+to provide an effective hedge against the longevity basis risk. The reference
+population is modelled by using the Lee-Carter model with the renewal process
+and exponential jumps proposed by \""Ozen and \c{S}ahin (2020) and the dynamics
+of the book population are specified. The analysis based on the UK mortality
+data indicates that the proposed model for the reference population and the
+common age effect model for the book population provide a better fit compared
+to the other models considered in the paper. Different two-population models
+are used to investigate the impact of the sampling risk on the index-based
+hedge as well as to analyse the risk reduction regarding hedge effectiveness.
+The results show that the proposed model provides a significant risk reduction
+when mortality jumps and the sampling risk are taken into account.
+","q-fin.RM q-fin.MF","2021-01-19","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","1b4e80dbc400c12d632f8eacf1a6384b","MORTALITE;RISK","İki nüfuslu mortalite modeli, uzun ömürlülük baz riski","claude"
+"1804.00223","Indifference pricing of pure endowments via BSDEs under partial
+  information","  In this paper we investigate the pricing problem of a pure endowment contract
+when the insurer has a limited information on the mortality intensity of the
+policyholder. The payoff of this kind of policies depends on the residual life
+time of the insured as well as the trend of a portfolio traded in the financial
+market, where investments in a riskless asset, a risky asset and a longevity
+bond are allowed. We propose a modeling framework that takes into account
+mutual dependence between the financial and the insurance markets via an
+observable stochastic process, which affects the risky asset and the mortality
+index dynamics. Since the market is incomplete due to the presence of basis
+risk, in alternative to arbitrage pricing we use expected utility maximization
+under exponential preferences as evaluation approach, which leads to the
+so-called indifference price. Under partial information this methodology
+requires filtering techniques that can reduce the original control problem to
+an equivalent problem in complete information. Using stochastic dynamics
+techniques, we characterize the indifference price of the insurance derivative
+via the solutions of suitable backward stochastic differential equations.
+","q-fin.MF","2020-07-23","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","861945872e55503faf07415475f0f7df","PRIM","Pure endowment fiyatlaması","claude"
+"2609.04933","Goodness-of-fit testing for the Pareto type-I distribution based on a mean residual life characterization","The statistical analysis of heavy-tailed data has received considerable attention because extreme observations frequently arise in many practical applications. The Pareto type-I distribution is a fundamental heavy-tailed model used in economics, finance, actuarial science, insurance, reliability, and extreme value analysis. In this paper, we propose novel goodness-of-fit tests for the Pareto distribution using a mean residual life characterization. The test statistic is constructed using U-statistic theory, and its asymptotic behaviour is established under both the null and alternative hypotheses. Its finite-sample performance is evaluated through Monte Carlo simulations using maximum-likelihood and method-of-moments estimation and compared with existing tests. The results show that the proposed test controls the nominal significance level and performs competitively in terms of power across a broad range of alternatives. Finally, the proposed methodology is illustrated using the Danish fire insurance loss and pollution datasets.","stat.ME math.ST stat.TH","2026-09-07","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","29026b964073e214bd419b7c5a49e222","CIKAR","SINIRDA: Pareto uyum testi; yangın sigortası verisi örnek","claude"
+"2612.08100","Actuarial Tail-Risk Analysis of Athena Autocalls: Pricing, Stochastic Lifetime and Extreme Capital-Loss Risk","This paper develops a unified stochastic, pricing, and actuarial framework for Athena autocallable structured notes. Their contractual structure combines discrete early redemption, a stochastic effective lifetime, and conditional capital-loss exposure, creating an asymmetric role for upward and downward tail movements. To represent these features, we introduce a two-tail tempered-Pareto stochastic-volatility jump-diffusion (TTP--SVJD) model specified jointly under the physical measure $\mathbb P$ and an equivalent martingale measure $\mathbb Q$. The passage from $\mathbb P$ to $\mathbb Q$ is constructed through an explicit change of Brownian drifts and the compensator of the marked jump process, clarifying which parameters are preserved and which reflect volatility and jump risk premia. Stochastic volatility and continuously distributed jump marks generate market incompleteness, so no-arbitrage does not determine a unique pricing measure; we therefore characterize an admissible family of structure-preserving equivalent martingale measures. A stylized Monte Carlo analysis under both $\mathbb P$ and $\mathbb Q$ illustrates early-redemption probabilities, effective lifetime, capital-loss probability, VaR, TVaR, and risk-neutral pricing, together with sensitivity to the positive- and negative-tail parameters. The framework thus links arbitrage-free valuation with actuarial tail-risk analysis while preserving the distinction between real-world and risk-neutral quantities.","q-fin.PR math.PR","2026-12-08","http://creativecommons.org/licenses/by-nc-nd/4.0/","3f31f0ac609b12be9656e89978b40d9d","CIKAR","SINIRDA: yapılandırılmış not; aktüeryal yöntem, sigorta ürünü değil","claude"
+"2604.26188","Efficient and Interpretable Transformer for Counterfactual Fairness","The growing reliance of machine learning models in high-stakes, highly regulated domains such as finance and insurance has created a growing tension between predictive performance, interpretability, and regulatory fairness requirements. In these settings, models are expected not only to deliver reliable predictions but also to provide transparent decision rationales and comply with strict fairness requirements. Attention-based transformers offer powerful mechanisms for modeling complex data relationships as demonstrated in various language tasks, yet their attention mechanisms alone do not ensure counterfactually fair predictions, even when combined with fairness-aware techniques. To address these limitations, we propose the Feature Correlation Transformer (FCorrTransformer), an attention-light architecture tailored for tabular data. In this design, the attention matrix admits a direct statistical interpretation as pairwise feature dependencies, enhancing both interpretability and efficiency. Leveraging this structure, we introduce Counterfactual Attention Regularization (CAR), a framework that enforces group-invariant fair representations of sensitive features at the attention level, promoting counterfactually fair predictions without relying on explicit causal assumptions. Empirical evaluations on imbalanced classification and regression benchmarks demonstrate that FCorrTransformer combined with CAR achieves strong counterfactual fairness while maintaining competitive predictive performance and substantially reducing model complexity compared with standard transformer-based baselines. Overall, this work bridges a critical gap between fairness theory and machine learning models, offering a practical framework for responsible AI in regulatory-sensitive domains.","cs.LG","2026-04-30","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","7d7972604202df784a703ba813cd1541","CIKAR","Adil makine öğrenmesi; sigorta yalnızca alan örneği","claude"
+"2007.03369","A 2$\times$2 random switching model and its dual risk model","  In this article a special case of an M/G/2-queue is considered, where the two
+servers are exposed to two types of jobs that are distributed among the servers
+via a random switch. In this model the asymptotic behaviour of the workload
+buffer exceedance probabilities for the two single servers/ both servers
+together/ one (unspecified) server is determined. Hereby one has to distinguish
+between jobs that are either heavy-tailed or light-tailed. The results are
+derived via the dual risk model of the studied M/G/2-queue for which the
+asymptotic behaviour of different ruin probabilities is determined.
+","math.PR","2021-04-07","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","872c6edbb01f023acd79bde1ab37cfd0","CIKAR","SINIRDA: kuyruk modeli; iflas olasılığı araç olarak","claude"
+"2201.02647","Data-Efficient Information Extraction from Form-Like Documents","  Automating information extraction from form-like documents at scale is a
+pressing need due to its potential impact on automating business workflows
+across many industries like financial services, insurance, and healthcare. The
+key challenge is that form-like documents in these business workflows can be
+laid out in virtually infinitely many ways; hence, a good solution to this
+problem should generalize to documents with unseen layouts and languages. A
+solution to this problem requires a holistic understanding of both the textual
+segments and the visual cues within a document, which is non-trivial. While the
+natural language processing and computer vision communities are starting to
+tackle this problem, there has not been much focus on (1) data-efficiency, and
+(2) ability to generalize across different document types and languages.
+  In this paper, we show that when we have only a small number of labeled
+documents for training (~50), a straightforward transfer learning approach from
+a considerably structurally-different larger labeled corpus yields up to a 27
+F1 point improvement over simply training on the small corpus in the target
+domain. We improve on this with a simple multi-domain transfer learning
+approach, that is currently in production use, and show that this yields up to
+a further 8 F1 point improvement. We make the case that data efficiency is
+critical to enable information extraction systems to scale to handle hundreds
+of different document-types, and learning good representations is critical to
+accomplishing this.
+","cs.LG cs.IR","2022-01-14","http://creativecommons.org/licenses/by/4.0/","2e0a9410d75ba050ecef44cdafa5ff86","CIKAR","Form belgelerinden bilgi çıkarımı","claude"
+"2512.14662","Fixed-Income Pricing and the Replication of Liabilities","This paper develops a model-free framework for static fixed-income pricing and the replication of liability cash flows. The absence of static arbitrage across a universe of fixed-income instruments is equivalent to the existence of a strictly positive discount curve reproducing all observed prices. Linear programming duality then identifies the least-cost super-replication price with the largest value that any admissible discount curve assigns to the liability, so that the resulting bounds are attained and cannot be improved. Complementary slackness confines over-replication to dates that the optimal discount vector prices at zero, and a least-cost portfolio matches the liability exactly at no fewer dates than the rank of the cash-flow matrix. We also obtain generic uniqueness of that portfolio, an interpolation between quadratic hedging and super-replication, and a static treatment of swap--repo strategies. On US Treasury cross-sections the observed prices violate the law of one price, so that a discount curve must be estimated rather than bootstrapped; the least-cost portfolio then matches an annuity liability at almost every cash-flow date.","q-fin.MF","2026-09-22","http://creativecommons.org/licenses/by/4.0/","77d2a167722c8a1a57cfd22b5f29ed3b","REZERV","SINIRDA: yükümlülük nakit akışlarının kopyalanması","claude"
+"2606.09223","Sharp Bounds and Inference in Sample Selection Models with Treatment Endogeneity","This paper provides partial identification and inference for treatment effects in nonparametric sample selection models with endogenous treatment and (weak) sample selection monotonicity. Outcomes are observed only for a non-randomly selected subsample and treatment is endogenous because of noncompliance with assignment. The proposed bounds for intensive margin treatment effects among compliers are sharp and tighter than those of Chen and Flores (2015). For inference, we develop semiparametrically efficient orthogonal moments and a debiased machine learning procedure that permits valid root-$n$ inference under high-dimensional covariates and/or flexible functional forms. Simulation results indicate good finite sample performance. Applications to Job Corps and the Oregon Health Insurance Experiment show that the method can deliver substantially tighter effect bounds and confidence intervals than existing alternatives.","econ.EM","2026-06-09","http://creativecommons.org/licenses/by-nc-nd/4.0/","87d4abeae35ddf075a7e0aba19c8a7c3","CIKAR","Ekonometrik yöntem; sağlık sigortası deneyi örnek","claude"
+"2104.01579","An expansion formula for Hawkes processes and application to
+  cyber-insurance derivatives","  In this paper we provide an expansion formula for Hawkes processes which
+involves the addition of jumps at deterministic times to the Hawkes process in
+the spirit of the well-known integration by parts formula (or more precisely
+the Mecke formula) for Poisson functional. Our approach allows us to provide an
+expansion of the premium of a class of cyber insurance derivatives (such as
+reinsurance contracts including generalized Stop-Loss contracts) or risk
+management instruments (like Expected Shortfall) in terms of so-called shifted
+Hawkes processes. From the actuarial point of view, these processes can be seen
+as ""stressed"" scenarios. Our expansion formula for Hawkes processes enables us
+to provide lower and upper bounds on the premium (or the risk evaluation) of
+such cyber contracts and to quantify the surplus of premium compared to the
+standard modeling with a homogenous Poisson process.
+","math.PR","2021-04-06","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","6ac51292c1b82540daa93bb864af7815","PRIM;RISK","Siber sigortada prim ve risk ölçümü","claude"
+"2304.05986","Auditing ICU Readmission Rates in an Clinical Database: An Analysis of
+  Risk Factors and Clinical Outcomes","  This study presents a machine learning (ML) pipeline for clinical data
+classification in the context of a 30-day readmission problem, along with a
+fairness audit on subgroups based on sensitive attributes. A range of ML models
+are used for classification and the fairness audit is conducted on the model
+predictions. The fairness audit uncovers disparities in equal opportunity,
+predictive parity, false positive rate parity, and false negative rate parity
+criteria on the MIMIC III dataset based on attributes such as gender,
+ethnicity, language, and insurance group. The results identify disparities in
+the model's performance across different groups and highlights the need for
+better fairness and bias mitigation strategies. The study suggests the need for
+collaborative efforts among researchers, policymakers, and practitioners to
+address bias and fairness in artificial intelligence (AI) systems.
+","cs.LG","2023-04-13","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","5b49930e582f13536192aa14ec512d58","CIKAR","Yoğun bakım adalet denetimi","claude"
+"2607.16601","The conditional higher moment risk measure: second-order asymptotics with FGM contagion","This paper investigates second-order asymptotic expansions for the conditional higher moment (CoHM) coherent risk measure under a Farlie-Gumbel-Morgenstern (FGM) dependence structure, capturing a weak contagion between a primary loss risk and a reference risk. Assuming that the primary risk belongs to the Fr\'echet, Weibull, or Gumbel maximum domain of attraction, we systematically derive second-order asymptotic expansions using extreme value theory and second-order regular variation theory. Compared with existing first-order results, our refined approximations capture higher-order tail behavior and dependence effects more accurately. Numerical simulations confirm that the second-order asymptotics substantially reduce approximation errors, especially at extreme confidence levels. Empirical applications to insurance claim data further illustrate the practical superiority of the second-order approach.","q-fin.RM math.PR","2026-07-21","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","4a486c9f1faf4dcf0a40e21175ed6522","RISK","Koşullu yüksek moment risk ölçüsü","claude"
+"1806.06477","Privacy Preserving Analytics on Distributed Medical Data","  Objective: To enable privacy-preserving learning of high quality generative
+and discriminative machine learning models from distributed electronic health
+records.
+  Methods and Results: We describe general and scalable strategy to build
+machine learning models in a provably privacy-preserving way. Compared to the
+standard approaches using, e.g., differential privacy, our method does not
+require alteration of the input biomedical data, works with completely or
+partially distributed datasets, and is resilient as long as the majority of the
+sites participating in data processing are trusted to not collude. We show how
+the proposed strategy can be applied on distributed medical records to solve
+the variables assignment problem, the key task in exact feature selection and
+Bayesian networks learning.
+  Conclusions: Our proposed architecture can be used by health care
+organizations, spanning providers, insurers, researchers and computational
+service providers, to build robust and high quality predictive models in cases
+where distributed data has to be combined without being disclosed, altered or
+otherwise compromised.
+","cs.CR","2018-06-19","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","0ac180c7d81123f9d5d64372371e0eef","CIKAR","Tıbbi veri gizliliği","claude"
+"2504.16530","Modern Computational Methods in Reinsurance Optimization: From Simulated
+  Annealing to Quantum Branch & Bound","  We propose and implement modern computational methods to enhance catastrophe
+excess-of-loss reinsurance contracts in practice. The underlying optimization
+problem involves attachment points, limits, and reinstatement clauses, and the
+objective is to maximize the expected profit while considering risk measures
+and regulatory constraints. We study the problem formulation, paving the way
+for practitioners, for two very different approaches: A local search optimizer
+using simulated annealing, which handles realistic constraints, and a branch &
+bound approach exploring the potential of a future speedup via quantum branch &
+bound. On the one hand, local search effectively generates contract structures
+within several constraints, proving useful for complex treaties that have
+multiple local optima. On the other hand, although our branch & bound
+formulation only confirms that solving the full problem with a future quantum
+computer would require a stronger, less expensive bound and substantial
+hardware improvements, we believe that the designed application-specific bound
+is sufficiently strong to serve as a basis for further works. Concisely, we
+provide insurance practitioners with a robust numerical framework for contract
+optimization that handles realistic constraints today, as well as an outlook
+and initial steps towards an approach which could leverage quantum computers in
+the future.
+","math.OC q-fin.CP quant-ph","2025-04-29","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","6d90626e890928996dcc6b59b6239340","RISK","Reasürans sözleşmesi optimizasyonu","claude"
+"2408.01007","Extreme-value analysis in nano-biological systems: Applications and
+  Implications","  Extreme value analysis (EVA) is a statistical method that studies the
+properties of extreme values of datasets, crucial for fields like engineering,
+meteorology, finance, insurance, and environmental science. EVA models extreme
+events using distributions such as Fr\'echet, Weibull, or Gumbel, aiding in
+risk prediction and management. This review explores EVA's application to
+nanoscale biological systems. Traditionally, biological research focuses on
+average values from repeated experiments. However, EVA offers insights into
+molecular mechanisms by examining extreme data points. We introduce EVA's
+concepts with simulations and review its use in studying motor protein
+movements within cells, highlighting the importance of in vivo analysis due to
+the complex intracellular environment. We suggest EVA as a tool for extracting
+motor proteins' physical properties in vivo and discuss its potential in other
+biological systems. While there have been only a few applications of EVA to
+biological systems, it holds promise for uncovering hidden properties in
+extreme data, promoting its broader application in life sciences.
+","physics.bio-ph cond-mat.soft","2024-10-15","http://creativecommons.org/licenses/by-nc-nd/4.0/","192af8e6c032490b2aed6bd9bb2d890f","CIKAR","Biyolojide uç değer analizi","claude"
+"1104.5409","Generalized Logistic Models and its orthant tail dependence","  The Multivariate Extreme Value distributions have shown their usefulness in
+environmental studies, financial and insurance mathematics. The Logistic or
+Gumbel-Hougaard distribution is one of the oldest multivariate extreme value
+models and it has been extended to asymmetric models. In this paper we
+introduce generalized logistic multivariate distributions. Our tools are
+mixtures of copulas and stable mixing variables, extending approaches in Tawn
+(1990), Joe and Hu (1996) and Foug\`eres et al. (2009). The parametric family
+of multivariate extreme value distributions considered presents a flexible
+dependence structure and we compute for it the multivariate tail dependence
+coefficients considered in Li (2009).
+","math.PR","2011-04-29","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","3870a9b6788974c516075652cc9f5115","CIKAR","Kopula teorisi","claude"
+"cond-mat/0307226","Modelling and computer simulation of an insurance policy: A search for
+  maximum profit","  We have developed a model for a life insurance policy. In this model the net
+gain is calculated by computer simulation for a particular type of lifetime
+distribution function. We observed that the net gain becomes maximum for a
+particular value of upper age of last premium. This paper is dedicated to
+Professor Dietrich Stauffer on the occassion of his 60-th birthday.
+","cond-mat.stat-mech q-fin.CP q-fin.ST","2015-06-24","(belirtilmemiş)","94df8835f8c5c54e25bcca86dc692e5a","PRIM","Hayat poliçesinde kârı en çoklayan prim süresi","claude"
+"2406.09105","INS-MMBench: A Comprehensive Benchmark for Evaluating LVLMs' Performance in Insurance","Large Vision-Language Models (LVLMs) and Multimodal Large Language Models (MLLMs) have demonstrated outstanding performance in various general multimodal applications and have shown increasing promise in specialized domains. However, their potential in the insurance domain-characterized by diverse application scenarios and rich multimodal data-remains largely underexplored. To date, there is no systematic review of multimodal tasks, nor a benchmark specifically designed to assess the capabilities of LVLMs in insurance. This gap hinders the development of LVLMs within the insurance industry. This study systematically reviews and categorizes multimodal tasks for 4 representative types of insurance: auto, property, health, and agricultural. We introduce INS-MMBench, the first hierarchical benchmark tailored for the insurance domain. INS-MMBench encompasses 22 fundamental tasks, 12 meta-tasks and 5 scenario tasks, enabling a comprehensive and progressive assessment from basic capabilities to real-world use cases. We benchmark 11 leading LVLMs, including closed-source models such as GPT-4o and open-source models like LLaVA. Our evaluation validates the effectiveness of INS-MMBench and offers detailed insights into the strengths and limitations of current LVLMs on a variety of insurance-related multimodal tasks. We hope that INS-MMBench will accelerate the integration of LVLMs into the insurance industry and foster interdisciplinary research. Our dataset and evaluation code are available at https://github.com/FDU-INS/INS-MMBench.","cs.CV cs.AI cs.CL cs.LG","2025-08-11","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","584616eaf26125c39f89fd21b061b2b4","DIGER","Sigortada görsel dil modeli testi","claude"
+"1203.6507","Evolutionary Model of the Personal Income Distribution","  The aim of this work is to establish the personal income distribution from
+the elementary constituents of a free market; products of a representative good
+and agents forming the economic network. The economy is treated as a
+self-organized system. Based on the idea that the dynamics of an economy is
+governed by slow modes, the model suggests that for short time intervals a
+fixed ratio of total labour income (capital income) to net income exists
+(Cobb-Douglas relation). Explicitly derived is Gibrat's law from an
+evolutionary market dynamics of short term fluctuations. The total private
+income distribution is shown to consist of four main parts. From capital income
+of private firms the income distribution contains a lognormal distribution for
+small and a Pareto tail for large incomes. Labour income contributes an
+exponential distribution. Also included is the income from a social insurance
+system, approximated by a Gaussian peak. The evolutionary model is able to
+reproduce the stylized facts of the income distribution, shown by a comparison
+with empirical data of a high resolution income distribution. The theory
+suggests that in a free market competition between products is ultimately the
+origin of the uneven income distribution.
+","q-fin.GN stat.AP","2015-06-04","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","ba1d45165ee593e25ed5e4adf4c6f34d","CIKAR","Gelir dağılımı modeli","claude"
+"1510.00616","Conditional risk measures in a bipartite market structure","  In this paper we study the effect of network structure between agents and
+objects on measures for systemic risk. We model the influence of sharing large
+exogeneous losses to the financial or (re)insuance market by a bipartite graph.
+Using Pareto-tailed losses and multivariate regular variation we obtain
+asymptotic results for systemic conditional risk measures based on the
+Value-at-Risk and the Conditional Tail Expectation. These results allow us to
+assess the influence of an individual institution on the systemic or market
+risk and vice versa through a collection of conditional systemic risk measures.
+For large markets Poisson approximations of the relevant constants are provided
+in the example of an insurance market. The example of an underlying homogeneous
+random graph is analysed in detail, and the results are illustrated through
+simulations.
+","q-fin.RM","2015-10-05","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","b16784043a2defe57d37e8426327941b","RISK","(Re)asürans piyasasında sistemik risk","claude"
+"2211.01116","Medical Bill Shock and Imperfect Moral Hazard","  Consumers are sensitive to medical prices when consuming care, but delays in
+price information may distort moral hazard. We study how medical bills affect
+household spillover spending following utilization, leveraging variation in
+insurer claim processing times. Households increase spending by 22\% after a
+scheduled service, but then reduce spending by 11\% after the bill arrives.
+Observed bill effects are consistent with resolving price uncertainty; bill
+effects are strongest when pricing information is particularly salient. A model
+of demand for healthcare with delayed pricing information suggests households
+misperceive pricing signals prior to bills, and that correcting these
+perceptions reduce average (median) spending by 16\% (7\%) annually.
+","econ.GN q-fin.EC","2024-03-06","http://creativecommons.org/licenses/by/4.0/","119c38c4fd509609b242cbca6325fc30","DIGER","Sağlık sigortasında ahlaki riziko ve harcama","claude"
+"2309.02814","Can Telematics Improve Driving Style? The Use of Behavioural Data in
+  Motor Insurance","  Motor insurance can use telematics data not only to understand the individual
+driving style, but also to implement innovative coaching strategies that feed
+back to the drivers, through an app, the aggregated information extracted from
+the data. The purpose is to encourage an improvement in their driving style.
+Precondition for this improvement is that drivers are digitally engaged, that
+is, they interact with the app. Our hypothesis is that the effectiveness of
+current experimentations depends on the integration of two distinct types of
+behavioural data: behavioural data on driving style and behavioural data on
+users' interaction with the app. Based on the empirical investigation of the
+dataset of a company selling a telematics motor insurance policy, our research
+shows that there is a correlation between engagement with the app and
+improvement of driving style, but the analysis must distinguish different
+groups of users with different driving abilities, and take into account time
+differences. Our findings contribute to clarify the methodological challenges
+that must be addressed when exploring engagement and coaching effectiveness in
+proactive insurance policies. We conclude by discussing the possibility and
+difficulties of tracking and using second-order behavioural data related to
+policyholder engagement with the app.
+","cs.CY","2024-12-31","http://creativecommons.org/licenses/by/4.0/","a38f5568983ae37e730feab39cd4b413","DIGER","Telematik ile sürüş davranışı","claude"
+"2501.09434","Agile System Development Lifecycle for AI Systems: Decision Architecture","  Agile system development life cycle (SDLC) focuses on typical functional and
+non-functional system requirements for developing traditional software systems.
+However, Artificial Intelligent (AI) systems are different in nature and have
+distinct attributes such as (1) autonomy, (2) adaptiveness, (3) content
+generation, (4) decision-making, (5) predictability and (6) recommendation.
+Agile SDLC needs to be enhanced to support the AI system development and
+ongoing post-deployment adaptation. The challenge is: how can agile SDLC be
+enhanced to support AI systems? The scope of this paper is limited to AI system
+enabled decision automation. Thus, this paper proposes the use of decision
+science to enhance the agile SDLC to support the AI system development.
+Decision science is the study of decision-making, which seems useful to
+identify, analyse and describe decisions and their architecture subject to
+automation via AI systems. Specifically, this paper discusses the decision
+architecture in detail within the overall context of agile SDLC for AI systems.
+The application of the proposed approach is demonstrated with the help of an
+example scenario of insurance claim processing. This initial work indicated the
+usability of a decision science to enhancing the agile SDLC for designing and
+implementing the AI systems for decision-automation. This work provides an
+initial foundation for further work in this new area of decision architecture
+and agile SDLC for AI systems.
+","cs.SE","2025-01-20","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","bc908ee9a30934d999bc01f1d1ed5493","CIKAR","Yapay zekâ geliştirme süreci; hasar işleme örnek","claude"
+"2002.01647","Knowledge Federation: A Unified and Hierarchical Privacy-Preserving AI
+  Framework","  With strict protections and regulations of data privacy and security,
+conventional machine learning based on centralized datasets is confronted with
+significant challenges, making artificial intelligence (AI) impractical in many
+mission-critical and data-sensitive scenarios, such as finance, government, and
+health. In the meantime, tremendous datasets are scattered in isolated silos in
+various industries, organizations, different units of an organization, or
+different branches of an international organization. These valuable data
+resources are well underused. To advance AI theories and applications, we
+propose a comprehensive framework (called Knowledge Federation - KF) to address
+these challenges by enabling AI while preserving data privacy and ownership.
+Beyond the concepts of federated learning and secure multi-party computation,
+KF consists of four levels of federation: (1) information level, low-level
+statistics and computation of data, meeting the requirements of simple queries,
+searching and simplistic operators; (2) model level, supporting training,
+learning, and inference; (3) cognition level, enabling abstract feature
+representation at various levels of abstractions and contexts; (4) knowledge
+level, fusing knowledge discovery, representation, and reasoning. We further
+clarify the relationship and differentiation between knowledge federation and
+other related research areas. We have developed a reference implementation of
+KF, called iBond Platform, to offer a production-quality KF platform to enable
+industrial applications in finance, insurance et al. The iBond platform will
+also help establish the KF community and a comprehensive ecosystem and usher in
+a novel paradigm shift towards secure, privacy-preserving and responsible AI.
+As far as we know, knowledge federation is the first hierarchical and unified
+framework for secure multi-party computing and learning.
+","cs.CR cs.AI cs.LG","2020-05-25","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","6e1db0d3a3de6fe99621825c3a35c823","CIKAR","Federatif öğrenme çerçevesi","claude"
+"2112.05319","Multivariate double truncated expectation and covariance risk measures
+  for elliptical distributions","  The main objective of this work is to calculate the multivariate double
+truncated expectation (MDTE) and covariance (MDTCov) for elliptical
+distributions. We also consider double truncated expectation (DTE) and variance
+(DTV) for univariate elliptical distributions. The exact expressions of MDTE
+and MDTCov are derived for some special cases of the family, such as normal,
+student-$t$, logistic, Laplace and Pearson type VII distributions. As numerical
+illustration, the DTE, DTV, MDTE and MDTCov for normal distribution are
+computed in details. Finally, we discuss MDTE and MDTCov of three industry
+segments' (Banks, Insurance, Financial and Credit Service) stock return in
+London stock exchange.
+","math.ST stat.TH","2021-12-13","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","6fb41e301f69cb657fd9a87a47fc4062","CIKAR","SINIRDA: risk ölçüsü hesabı; sigorta hisseleri örnek","claude"
+"2512.08890","Modelling and valuation of catastrophe bonds across multiple regions","The insurance-linked securities (ILS) market, as a form of alternative risk transfer, has been at the forefront of innovative risk-transfer solutions. The catastrophe bond (CAT bond) market now represents almost half of the entire ILS market and is growing steadily. Since CAT bonds are often tied to risks in different regions, we follow this idea by constructing different pricing models that incorporate various scenarios of dependence between catastrophe losses in different areas. Namely, we consider independent, proportional, and arbitrary two-dimensional distribution cases. We also derive a normal approximation of the prices. Finally, to include the market price of risk, we apply Wang's transform. We illustrate the differences between the scenarios and the performance of the approximation on the Property Claim Services data.","q-fin.PR","2025-12-10","http://creativecommons.org/licenses/by/4.0/","3cd7986b475750aae96e410ec5d16d0e","PRIM","Katastrofi tahvili fiyatlaması","claude"
+"2111.01239","Refundable income annuities: Feasibility of money-back guarantees","  Refundable income annuities (IA), such as cash-refund and instalment-refund,
+differ in material ways from the life-only version beloved by economists. In
+addition to lifetime income they guarantee the annuitant or beneficiary will
+receive their money back albeit slowly over time. We document that refundable
+IAs now represent the majority of sales in the U.S., yet they are mostly
+ignored by insurance and pension economists. And, although their pricing,
+duration, and money's-worth-ratio is complicated by recursivity which will be
+explained, we offer a path forward to make refundable IAs tractable.
+  A key result concerns the market price of cash-refund IAs, when the actuarial
+present value is grossed-up by an insurance loading. We prove that price is
+counterintuitively no longer a declining function of age and older buyers might
+pay more than younger ones. Moreover, there exists a threshold valuation rate
+below which no price is viable. This may also explain why inflation-adjusted
+IAs have all but disappeared.
+","q-fin.PR","2021-11-03","http://creativecommons.org/licenses/by/4.0/","8de684972f2fbc7746b85b2629d57be2","PRIM","Para iadeli annüite fiyatlaması","claude"
+"1205.1533","Central Counterparty Risk","  A clearing member of a Central Counterparty (CCP) is exposed to losses on
+their default fund and initial margin contributions. Such losses can be
+incurred whenever the CCP has insufficient funds to unwind the portfolio of a
+defaulting clearing member. This does not necessarily require the default of
+the CCP itself. In this note we aim to quantify the risk a financial
+institution has when facing a CCP.
+  We show that a clearing member's CCP risk is given by a sum of exposures to
+each of the other clearing members. This arises because of the implicit default
+insurance that each member has provided in the form of mutualised, loss sharing
+collateral. We calculate the exposures by explicitly modeling the capital
+structure of a CCP as well as the loss distributions of the individual member
+portfolios.
+  An important consideration in designing the model is the limited transparency
+with respect to the portfolio composition and collateral levels of individual
+clearing members. To overcome this we leverage the fact that, for a typical
+CCP, margin levels are risk-based. In particular, we parameterise the portfolio
+loss tail as a Pareto distribution and we calibrate this to the CCP defined
+probability of losses exceeding the posted initial margin levels.
+  A key aspect of the model is that we explicitly take into account wrong-way
+risk, i.e. the fact that member defaults are more likely to occur in stressed
+market conditions, as well as potential contagion between a member's default
+and the losses on his portfolio.
+","q-fin.RM q-fin.PR","2012-05-09","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","1d5b82752c284c7abe043b8d9ebc7e6e","CIKAR","Merkezi karşı taraf riski","claude"
+"2609.38582","A tree-based scan statistic for database studies with time-to-event outcomes","Tree-based scan statistics (TBSSs) are machine learning methods for disproportionality analyses. They simultaneously scan for thousands of hierarchically related health outcomes to detect potential signals of harm from drugs and vaccines, controlling for multiplicity. TBSSs have been extensively used to mine insurance claims databases to detect potential drug adverse events. Current TBSS implementations do not allow comparative safety evaluations with time-to-event outcomes. Explicitly accounting for event timing in analyses can improve power to detect signals compared to methods that use only event counts. We propose three TBSS methods that explicitly leverage event timing to detect potentially harmful effects of drugs. The first assumes proportional hazard rates for each node of the outcome hierarchy and uses a permutation scheme for inference. The second builds on exponential survival models for the terminal nodes of the hierarchy, assuming constant hazard rates at each node, and uses a parametric bootstrap for inference. The third uses robust asymptotic approximations of the hazard rates in connection with an approximate parametric bootstrap. We compare the proposed methods with standard event count based TBSSs in simulation scenarios. Finally, we present results from a database study comparing two glucose-lowering medications among adults with type 2 diabetes.","stat.ME stat.AP","2026-10-01","http://creativecommons.org/licenses/by/4.0/","fb4b245a0e7d3da64cd4beed07feeac6","CIKAR","İlaç güvenliği istatistiği","claude"
+"1305.5915","Model-free CPPI","  We consider Constant Proportion Portfolio Insurance (CPPI) and its dynamic
+extension, which may be called Dynamic Proportion Portfolio Insurance (DPPI).
+It is shown that these investment strategies work within the setting of
+F\""ollmer's pathwise It\^o calculus, which makes no probabilistic assumptions
+whatsoever. This shows, on the one hand, that CPPI and DPPI are completely
+independent of any choice of a particular model for the dynamics of asset
+prices. They even make sense beyond the class of semimartingale sample paths
+and can be successfully defined for models admitting arbitrage, including some
+models based on fractional Brownian motion. On the other hand, the result can
+be seen as a case study for the general issue of robustness in the face of
+model uncertainty in finance.
+","q-fin.PM math.PR","2014-01-17","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","2b1398ecc3d8ca91a99968e344af9063","CIKAR","CPPI yatırım stratejisi","claude"
+"1601.02149","Computing semiparametric bounds on the expected payments of insurance
+  instruments via column generation","  It has been recently shown that numerical semiparametric bounds on the
+expected payoff of fi- nancial or actuarial instruments can be computed using
+semidefinite programming. However, this approach has practical limitations.
+Here we use column generation, a classical optimization technique, to address
+these limitations. From column generation, it follows that practical univari-
+ate semiparametric bounds can be found by solving a series of linear programs.
+In addition to moment information, the column generation approach allows the
+inclusion of extra information about the random variable; for instance,
+unimodality and continuity, as well as the construction of corresponding
+worst/best-case distributions in a simple way.
+","q-fin.PR stat.ME","2016-01-12","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","0bb3412a9e9f21dc78cdb941d352a0b9","PRIM","Sigorta araçlarının beklenen ödemesine sınırlar","claude"
+"1505.06298","Learning the dependence structure of rare events: a non-asymptotic study","  Assessing the probability of occurrence of extreme events is a crucial issue
+in various fields like finance, insurance, telecommunication or environmental
+sciences. In a multivariate framework, the tail dependence is characterized by
+the so-called stable tail dependence function (STDF). Learning this structure
+is the keystone of multivariate extremes. Although extensive studies have
+proved consistency and asymptotic normality for the empirical version of the
+STDF, non-asymptotic bounds are still missing. The main purpose of this paper
+is to fill this gap. Taking advantage of adapted VC-type concentration
+inequalities, upper bounds are derived with expected rate of convergence in
+O(k^-1/2). The concentration tools involved in this analysis rely on a more
+general study of maximal deviations in low probability regions, and thus
+directly apply to the classification of extreme data.
+","math.ST stat.TH","2015-05-26","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","c46d38952824a041116e5f67dd7593db","CIKAR","Uç olaylarda bağımlılık teorisi","claude"
+"0910.3752","The Essential Role of Pair Matching in Cluster-Randomized Experiments,
+  with Application to the Mexican Universal Health Insurance Evaluation","  A basic feature of many field experiments is that investigators are only able
+to randomize clusters of individuals--such as households, communities, firms,
+medical practices, schools or classrooms--even when the individual is the unit
+of interest. To recoup the resulting efficiency loss, some studies pair similar
+clusters and randomize treatment within pairs. However, many other studies
+avoid pairing, in part because of claims in the literature, echoed by clinical
+trials standards organizations, that this matched-pair, cluster-randomization
+design has serious problems. We argue that all such claims are unfounded. We
+also prove that the estimator recommended for this design in the literature is
+unbiased only in situations when matching is unnecessary; its standard error is
+also invalid. To overcome this problem without modeling assumptions, we develop
+a simple design-based estimator with much improved statistical properties. We
+also propose a model-based approach that includes some of the benefits of our
+design-based estimator as well as the estimator in the literature. Our methods
+also address individual-level noncompliance, which is common in applications
+but not allowed for in most existing methods. We show that from the perspective
+of bias, efficiency, power, robustness or research costs, and in large or small
+samples, pairing should be used in cluster-randomized experiments whenever
+feasible; failing to do so is equivalent to discarding a considerable fraction
+of one's data. We develop these techniques in the context of a randomized
+evaluation we are conducting of the Mexican Universal Health Insurance Program.
+","stat.ME","2009-10-21","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","81cf7629832ba0bfac436cc524b99aba","CIKAR","Deney tasarımı; sağlık sigortası programı uygulama","claude"
+"1609.01807","Exact and efficient simulation of tail probabilities of heavy-tailed
+  infinite series","  We develop an efficient simulation algorithm for computing the tail
+probabilities of the infinite series $S = \sum_{n \geq 1} a_n X_n$ when random
+variables $X_n$ are heavy-tailed. As $S$ is the sum of infinitely many random
+variables, any simulation algorithm that stops after simulating only fixed,
+finitely many random variables is likely to introduce a bias. We overcome this
+challenge by rewriting the tail probability of interest as a sum of a random
+number of telescoping terms, and subsequently developing conditional Monte
+Carlo based low variance simulation estimators for each telescoping term. The
+resulting algorithm is proved to result in estimators that a) have no bias, and
+b) require only a fixed, finite number of replications irrespective of how rare
+the tail probability of interest is. Thus, by combining a traditional variance
+reduction technique such as conditional Monte Carlo with more recent use of
+auxiliary randomization to remove bias in a multi-level type representation, we
+develop an efficient and unbiased simulation algorithm for tail probabilities
+of $S$. These have many applications including in analysis of financial
+time-series and stochastic recurrence equations arising in models in actuarial
+risk and population biology.
+","math.PR stat.CO","2016-09-08","http://arxiv.org/licenses/nonexclusive-distrib/1.0/","c6d2b638655afbffa95773876f2bc5a3","CIKAR","Kuyruk olasılığı simülasyonu; aktüerya yalnızca uygulama","claude"

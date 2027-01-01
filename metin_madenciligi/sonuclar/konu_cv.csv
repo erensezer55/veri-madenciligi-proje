@@ -1,0 +1,6 @@
+,makro_f1,makro_f1,mikro_f1,mikro_f1,birebir,birebir,en_az_bir_ortak,en_az_bir_ortak
+,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,
+en_sik_etiket,0.101,0.0,0.411,0.0,0.376,0.0,0.432,0.0
+tfidf_lojistik,0.508,0.04,0.613,0.018,0.552,0.021,0.645,0.018
+tum_etiketler,0.294,0.0,0.311,0.0,0.0,0.0,1.0,0.0

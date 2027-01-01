@@ -1,0 +1,5 @@
+,dogruluk,dogruluk,dengeli_dogruluk,dengeli_dogruluk,f1_ilgili,f1_ilgili,f1_cikar,f1_cikar,makro_f1,makro_f1,kappa,kappa
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,
+en_sik_sinif,0.625,0.0,0.5,0.0,0.769,0.0,0.0,0.0,0.385,0.0,0.0,0.0
+tfidf_lojistik,0.712,0.021,0.676,0.024,0.78,0.015,0.581,0.035,0.68,0.025,0.364,0.049
